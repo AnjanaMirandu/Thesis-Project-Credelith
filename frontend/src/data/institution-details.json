@@ -1,0 +1,292 @@
+{
+  "checkedAt": "2026-10-29",
+  "profiles": {
+    "211950810": {
+      "alias": "Vilnius University VU",
+      "website": "https://www.vu.lt/en/",
+      "unitsSource": "https://www.vu.lt/en/contacts",
+      "units": [
+        "Faculty of Chemistry and Geosciences",
+        "Faculty of Economics and Business Administration",
+        "Faculty of Philology",
+        "Faculty of Philosophy",
+        "Faculty of Physics",
+        "Life Sciences Center",
+        "Faculty of History",
+        "Kaunas Faculty",
+        "Faculty of Communication",
+        "Faculty of Mathematics and Informatics",
+        "Faculty of Medicine",
+        "Šiauliai Academy",
+        "Institute of International Relations and Political Science",
+        "Faculty of Law",
+        "Business School"
+      ]
+    },
+    "111950581": {
+      "alias": "Kaunas University of Technology KTU",
+      "website": "https://en.ktu.edu/",
+      "unitsSource": "https://en.ktu.edu/faculties/",
+      "units": [
+        "Faculty of Civil Engineering and Architecture",
+        "Faculty of Chemical Technology",
+        "Faculty of Electrical and Electronics Engineering",
+        "Faculty of Informatics",
+        "Faculty of Mechanical Engineering and Design",
+        "Faculty of Mathematics and Natural Sciences",
+        "Faculty of Social Sciences, Arts and Humanities",
+        "Panevėžys Faculty of Technologies and Business",
+        "School of Economics and Business"
+      ]
+    },
+    "111950243": {
+      "alias": "Vilnius Gediminas Technical University VILNIUS TECH",
+      "website": "https://vilniustech.lt/en/",
+      "unitsSource": "https://vilniustech.lt/en/faculties/",
+      "units": [
+        "Antanas Gustaitis Aviation Institute",
+        "Faculty of Environmental Engineering",
+        "Faculty of Architecture",
+        "Faculty of Electronics",
+        "Faculty of Fundamental Sciences",
+        "Faculty of Creative Industries",
+        "Lithuanian Maritime Academy",
+        "Faculty of Mechanics",
+        "Faculty of Civil Engineering",
+        "Faculty of Transport Engineering",
+        "Faculty of Business Management"
+      ]
+    },
+    "111950396": {
+      "alias": "Vytautas Magnus University VMU VDU",
+      "website": "https://www.vdu.lt/en/",
+      "unitsSource": "https://www.vdu.lt/wp-content/uploads/2025/04/VDU-ataskaita-2024-EN-WEB_1.pdf",
+      "units": [
+        "Faculty of Arts",
+        "Faculty of Economics and Management",
+        "Faculty of Catholic Theology",
+        "Faculty of Humanities",
+        "Faculty of Informatics",
+        "Faculty of Natural Sciences",
+        "Faculty of Law",
+        "Faculty of Social Sciences",
+        "Faculty of Political Science and Diplomacy",
+        "Music Academy",
+        "Education Academy",
+        "Agriculture Academy",
+        "Faculty of Agronomy",
+        "Faculty of Forestry and Ecology",
+        "Faculty of Bioeconomy Development",
+        "Faculty of Engineering"
+      ]
+    },
+    "302536989": {
+      "alias": "Lithuanian University of Health Sciences LSMU",
+      "website": "https://lsmu.lt/en/",
+      "unitsSource": "https://lsmu.lt/en/for-students/academic-information/",
+      "units": [
+        "Faculty of Medicine",
+        "Faculty of Pharmacy",
+        "Faculty of Nursing",
+        "Faculty of Public Health",
+        "Faculty of Odontology",
+        "Faculty of Veterinary Medicine",
+        "Faculty of Animal Science"
+      ]
+    },
+    "211951150": {
+      "alias": "Klaipėda University KU",
+      "website": "https://www.ku.lt/en/",
+      "unitsSource": "https://www.ku.lt/en/university/structure-1-1",
+      "units": [
+        "Faculty of Marine Technologies and Natural Sciences",
+        "Faculty of Social Sciences and Humanities",
+        "Faculty of Health Sciences",
+        "Institute of Baltic Region History and Archaeology",
+        "Marine Research Institute"
+      ]
+    },
+    "111951726": {
+      "alias": "Mykolas Romeris University MRU",
+      "website": "https://www.mruni.eu/en/",
+      "unitsSource": "https://www.mruni.eu/wp-content/uploads/2026/03/contactsEN.pdf",
+      "units": [
+        "Law School",
+        "Faculty of Public Governance and Business",
+        "Faculty of Human and Social Studies",
+        "Public Security Academy"
+      ]
+    },
+    "111950624": {
+      "alias": "Lithuanian Academy of Music and Theatre LMTA",
+      "website": "https://lmta.lt/",
+      "unitsSource": "https://lmta.lt/kontaktai/",
+      "units": [
+        "Faculty of Music",
+        "Faculty of Theatre and Dance",
+        "National Film School",
+        "Klaipėda Faculty"
+      ]
+    },
+    "111950439": {
+      "alias": "Vilnius Academy of Arts VDA",
+      "website": "https://www.vda.lt/en/",
+      "unitsSource": "https://www.vda.lt/en/about-us/our-faculties-1/kaunas-faculty",
+      "units": [
+        "Vilnius Faculty",
+        "Kaunas Faculty",
+        "Klaipėda Faculty",
+        "Telšiai Faculty"
+      ]
+    },
+    "111966048": {
+      "alias": "LCC International University",
+      "website": "https://lcc.lt/",
+      "units": []
+    },
+    "111951530": {
+      "alias": "Lithuanian Sports University LSU",
+      "website": "https://www.lsu.lt/en/",
+      "units": []
+    },
+    "211959040": {
+      "alias": "General Jonas Žemaitis Military Academy of Lithuania LKA",
+      "website": "https://www.lka.lt/en/",
+      "units": []
+    },
+    "111963080": {
+      "alias": "Vilnius St Joseph Seminary",
+      "website": "https://www.seminarija.lt/",
+      "units": []
+    },
+    "111963319": {
+      "alias": "ISM University of Management and Economics",
+      "website": "https://www.ism.lt/en/",
+      "units": []
+    },
+    "111968775": {
+      "alias": "Kazimieras Simonavičius University KSU",
+      "website": "https://ksu.lt/en/",
+      "units": []
+    },
+    "300548028": {
+      "alias": "European Humanities University EHU",
+      "website": "https://en.ehuniversity.lt/",
+      "units": []
+    },
+    "300975749": {
+      "alias": "University of Bialystok Vilnius Branch Faculty of Economics and Informatics",
+      "website": "https://wilno.uwb.edu.pl/en/",
+      "units": []
+    }
+  },
+  "programmeDetails": {
+    "6121GX006": {
+      "institutionCode": "302536989",
+      "award": "BSc in Health Sciences, General Practice Nurse",
+      "awardSource": "https://lsmu.lt/en/admission/undergraduate-studies/nursing/",
+      "languages": [
+        "English"
+      ],
+      "duration": "4 years"
+    },
+    "6011HX001": {
+      "institutionCode": "302536989",
+      "award": "MSc in Veterinary Sciences, Veterinary Doctor",
+      "awardSource": "https://lsmu.lt/en/admission/integrated-studies/veterinary-medicine/",
+      "languages": [
+        "English"
+      ],
+      "duration": "6 years"
+    },
+    "6121BX028": {
+      "institutionCode": "211951150",
+      "award": "BSc of Computing",
+      "awardSource": "https://www.ku.lt/en/bachelors-degree/fall-intake/informatics",
+      "languages": [
+        "English"
+      ],
+      "duration": "4 years"
+    },
+    "6011GX001": {
+      "institutionCode": "302536989",
+      "award": "Master of Health Sciences, Medical Doctor",
+      "awardSource": "https://www.aikos.smm.lt/en/StudyProgramm/Licences/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?f=ProgEn&key=4423&o=PROG&pt=of"
+    },
+    "6011GX003": {
+      "institutionCode": "302536989",
+      "award": "MSc in Health Sciences, Pharmacist",
+      "awardSource": "https://lsmu.lt/en/admission/integrated-studies/pharmacy/"
+    },
+    "6121BX006": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "award": "Bachelor of Computing",
+      "awardSource": "https://mif.vu.lt/lt3/en/studies/bachelor-studies",
+      "languages": [
+        "Lithuanian",
+        "English"
+      ],
+      "duration": "4 years"
+    },
+    "6121BX007": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "award": "Bachelor’s Degree in Computing",
+      "awardSource": "https://mif.vu.lt/lt3/en/studies/bachelor-studies",
+      "languages": [
+        "Lithuanian",
+        "English"
+      ],
+      "duration": "4 years"
+    },
+    "6121AX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "award": "Bachelor of Mathematical Sciences",
+      "awardSource": "https://mif.vu.lt/lt3/en/studies/bachelor-studies",
+      "languages": [
+        "Lithuanian",
+        "English"
+      ],
+      "duration": "3 years"
+    },
+    "6121BX010": {
+      "institutionCode": "111950581",
+      "faculty": "Faculty of Informatics",
+      "facultySource": "https://admissions.ktu.edu/programme/b-informatics/",
+      "award": "Bachelor of Computing",
+      "awardSource": "https://admissions.ktu.edu/programme/b-informatics/",
+      "languages": [
+        "Lithuanian",
+        "English"
+      ],
+      "duration": "4 years"
+    },
+    "6211BX011": {
+      "institutionCode": "111950581",
+      "faculty": "Faculty of Informatics",
+      "facultySource": "https://admissions.ktu.edu/programme/m-software-engineering/",
+      "award": "Master of Computing",
+      "awardSource": "https://admissions.ktu.edu/programme/m-software-engineering/",
+      "languages": [
+        "Lithuanian"
+      ],
+      "duration": "2 years"
+    },
+    "6121BX022": {
+      "institutionCode": "111950243",
+      "faculty": "Faculty of Fundamental Sciences",
+      "facultySource": "https://vilniustech.lt/en/study-programme/information-systems-17045-u-454/",
+      "award": "Bachelor of Informatics Sciences",
+      "awardSource": "https://vilniustech.lt/en/study-programme/information-systems-17045-u-454/",
+      "languages": [],
+      "duration": "4 years"
+    }
+  },
+  "linksCheckedOn": "2026-10-30",
+  "scope": "Lithuanian universities"
+}

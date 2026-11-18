@@ -1,0 +1,1061 @@
+{
+  "checkedOn": "2026-10-30",
+  "method": "Published AIKOS links checked against their institution or programme code. Missing exact records use the same institution programme list or the national dataset; numeric record IDs are never guessed.",
+  "institutions": {
+    "111950243": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090121&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090121&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111950396": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090281&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090281&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111950439": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090114&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090114&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111950581": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090113&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090113&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111950624": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090115&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090115&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111951530": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090112&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090112&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111951726": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090108&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090108&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111963080": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090341&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090341&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111963319": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090342&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090342&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111966048": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090103&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090103&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "111968775": {
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090369&pt=osr&ro=11704&searchCode=InstProgList",
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=InstEn&key=88603090369&pt=of"
+    },
+    "211950810": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090133&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090133&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "211951150": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090119&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090119&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "211959040": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88603090171&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88603090171&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "300548028": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88888880076&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88888880076&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "300975749": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88888880118&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88888880118&pt=osr&ro=11704&searchCode=InstProgList"
+    },
+    "302536989": {
+      "record": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=INST&f=Inst&key=88888880195&pt=of",
+      "programmes": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormSubsearchResult.aspx?o=INST&f=Inst&key=88888880195&pt=osr&ro=11704&searchCode=InstProgList"
+    }
+  },
+  "programmes": {
+    "6011GX003": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4454&pt=of"
+    },
+    "6011KX004": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1512&pt=of"
+    },
+    "6011MX001": {
+      "institutionCode": "300975749",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41804&pt=of"
+    },
+    "6011NX002": {
+      "institutionCode": "111963080",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4311&pt=of"
+    },
+    "6011PX001": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=9667&pt=of"
+    },
+    "6011PX003": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9685&pt=of"
+    },
+    "6011PX004": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9686&pt=of"
+    },
+    "6121AX009": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1783&pt=of"
+    },
+    "6121BX001": {
+      "institutionCode": "300975749",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9707&pt=of"
+    },
+    "6121BX035": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=31149&pt=of"
+    },
+    "6121BX036": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31524&pt=of"
+    },
+    "6121BX037": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31588&pt=of"
+    },
+    "6121CX013": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4476&pt=of"
+    },
+    "6121CX014": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4363&pt=of"
+    },
+    "6121CX018": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30676&pt=of"
+    },
+    "6121DX011": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4427&pt=of"
+    },
+    "6121DX014": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4480&pt=of"
+    },
+    "6121EX011": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3886&pt=of"
+    },
+    "6121EX019": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3872&pt=of"
+    },
+    "6121EX021": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4524&pt=of"
+    },
+    "6121EX024": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3746&pt=of"
+    },
+    "6121EX035": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1937&pt=of"
+    },
+    "6121EX041": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3881&pt=of"
+    },
+    "6121EX054": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3854&pt=of"
+    },
+    "6121EX055": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3600&pt=of"
+    },
+    "6121EX061": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3802&pt=of"
+    },
+    "6121EX062": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3883&pt=of"
+    },
+    "6121FX008": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3533&pt=of"
+    },
+    "6121FX011": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1511&pt=of"
+    },
+    "6121GX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3605&pt=of"
+    },
+    "6121GX003": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4453&pt=of"
+    },
+    "6121GX004": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4437&pt=of"
+    },
+    "6121GX005": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4435&pt=of"
+    },
+    "6121GX007": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4419&pt=of"
+    },
+    "6121GX009": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1509&pt=of"
+    },
+    "6121GX021": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42376&pt=of"
+    },
+    "6121GX022": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42400&pt=of"
+    },
+    "6121JX001": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4205&pt=of"
+    },
+    "6121JX005": {
+      "institutionCode": "300975749",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9708&pt=of"
+    },
+    "6121JX006": {
+      "institutionCode": "300975749",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9452&pt=of"
+    },
+    "6121JX009": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1612&pt=of"
+    },
+    "6121JX011": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9398&pt=of"
+    },
+    "6121JX012": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4022&pt=of"
+    },
+    "6121JX046": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2781&pt=of"
+    },
+    "6121JX048": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=2146&pt=of"
+    },
+    "6121JX051": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1775&pt=of"
+    },
+    "6121JX063": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=4114&pt=of"
+    },
+    "6121JX076": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30383&pt=of"
+    },
+    "6121JX078": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41974&pt=of"
+    },
+    "6121JX080": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42388&pt=of"
+    },
+    "6121KX011": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=41722&pt=of"
+    },
+    "6121LX001": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9603&pt=of"
+    },
+    "6121LX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4178&pt=of"
+    },
+    "6121LX003": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3094&pt=of"
+    },
+    "6121LX004": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9868&pt=of"
+    },
+    "6121LX005": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4177&pt=of"
+    },
+    "6121LX006": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1754&pt=of"
+    },
+    "6121LX007": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3612&pt=of"
+    },
+    "6121LX008": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3991&pt=of"
+    },
+    "6121LX009": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1411&pt=of"
+    },
+    "6121LX033": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2764&pt=of"
+    },
+    "6121LX070": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2818&pt=of"
+    },
+    "6121LX073": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31150&pt=of"
+    },
+    "6121LX075": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31565&pt=of"
+    },
+    "6121LX079": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42135&pt=of"
+    },
+    "6121LX080": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42405&pt=of"
+    },
+    "6121LX081": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42436&pt=of"
+    },
+    "6121LX083": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42488&pt=of"
+    },
+    "6121LX085": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42481&pt=of"
+    },
+    "6121LX086": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42535&pt=of"
+    },
+    "6121MX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=9531&pt=of"
+    },
+    "6121MX002": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4162&pt=of"
+    },
+    "6121NX002": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9865&pt=of"
+    },
+    "6121NX005": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4339&pt=of"
+    },
+    "6121NX006": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3043&pt=of"
+    },
+    "6121NX009": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4308&pt=of"
+    },
+    "6121NX011": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4342&pt=of"
+    },
+    "6121NX012": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4278&pt=of"
+    },
+    "6121NX013": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9663&pt=of"
+    },
+    "6121NX014": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4336&pt=of"
+    },
+    "6121NX026": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2078&pt=of"
+    },
+    "6121NX032": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1947&pt=of"
+    },
+    "6121NX039": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4338&pt=of"
+    },
+    "6121NX052": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3413&pt=of"
+    },
+    "6121NX060": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4337&pt=of"
+    },
+    "6121NX062": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3702&pt=of"
+    },
+    "6121NX075": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=20230&pt=of"
+    },
+    "6121NX076": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30378&pt=of"
+    },
+    "6121NX078": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41970&pt=of"
+    },
+    "6121PX002": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3192&pt=of"
+    },
+    "6121PX004": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=1630&pt=of"
+    },
+    "6121PX005": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3684&pt=of"
+    },
+    "6121PX006": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2995&pt=of"
+    },
+    "6121PX008": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1633&pt=of"
+    },
+    "6121PX009": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9200&pt=of"
+    },
+    "6121PX010": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1691&pt=of"
+    },
+    "6121PX011": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1570&pt=of"
+    },
+    "6121PX012": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3047&pt=of"
+    },
+    "6121PX013": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1541&pt=of"
+    },
+    "6121PX014": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1569&pt=of"
+    },
+    "6121PX015": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1542&pt=of"
+    },
+    "6121PX016": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1543&pt=of"
+    },
+    "6121PX024": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1548&pt=of"
+    },
+    "6121PX031": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3510&pt=of"
+    },
+    "6121PX059": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31339&pt=of"
+    },
+    "6121RX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4478&pt=of"
+    },
+    "6121RX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3401&pt=of"
+    },
+    "6121RX003": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=20246&pt=of"
+    },
+    "6121SX001": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9490&pt=of"
+    },
+    "6121SX002": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41967&pt=of"
+    },
+    "6121SX003": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41966&pt=of"
+    },
+    "6121SX004": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41965&pt=of"
+    },
+    "6122FC002": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41854&pt=of"
+    },
+    "6123JX001": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3136&pt=of"
+    },
+    "6123PX001": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30376&pt=of"
+    },
+    "6183JX001": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30380&pt=of"
+    },
+    "6211AX009": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1982&pt=of"
+    },
+    "6211BX007": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4529&pt=of"
+    },
+    "6211BX023": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42242&pt=of"
+    },
+    "6211BX024": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42243&pt=of"
+    },
+    "6211CX011": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4428&pt=of"
+    },
+    "6211CX016": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3416&pt=of"
+    },
+    "6211DX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4411&pt=of"
+    },
+    "6211DX011": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4482&pt=of"
+    },
+    "6211DX018": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42105&pt=of"
+    },
+    "6211EX002": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3920&pt=of"
+    },
+    "6211EX003": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3816&pt=of"
+    },
+    "6211EX006": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3823&pt=of"
+    },
+    "6211EX020": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1789&pt=of"
+    },
+    "6211EX024": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9556&pt=of"
+    },
+    "6211EX032": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3844&pt=of"
+    },
+    "6211EX033": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3761&pt=of"
+    },
+    "6211EX034": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1956&pt=of"
+    },
+    "6211EX048": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3880&pt=of"
+    },
+    "6211EX060": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3845&pt=of"
+    },
+    "6211EX063": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3848&pt=of"
+    },
+    "6211EX077": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42367&pt=of"
+    },
+    "6211FX017": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1985&pt=of"
+    },
+    "6211FX022": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31280&pt=of"
+    },
+    "6211GX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4438&pt=of"
+    },
+    "6211GX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4452&pt=of"
+    },
+    "6211GX003": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3114&pt=of"
+    },
+    "6211JX001": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1518&pt=of"
+    },
+    "6211JX004": {
+      "institutionCode": "300975749",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9709&pt=of"
+    },
+    "6211JX008": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4072&pt=of"
+    },
+    "6211JX032": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2077&pt=of"
+    },
+    "6211JX049": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3959&pt=of"
+    },
+    "6211JX064": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4050&pt=of"
+    },
+    "6211JX065": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2799&pt=of"
+    },
+    "6211JX068": {
+      "institutionCode": "111950243",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3007&pt=of"
+    },
+    "6211JX070": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1590&pt=of"
+    },
+    "6211JX080": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4260&pt=of"
+    },
+    "6211JX103": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=30381&pt=of"
+    },
+    "6211JX106": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31574&pt=of"
+    },
+    "6211KX007": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4207&pt=of"
+    },
+    "6211KX008": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1768&pt=of"
+    },
+    "6211KX010": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4265&pt=of"
+    },
+    "6211KX012": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1781&pt=of"
+    },
+    "6211KX018": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1578&pt=of"
+    },
+    "6211KX020": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9887&pt=of"
+    },
+    "6211KX030": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41732&pt=of"
+    },
+    "6211KX031": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42140&pt=of"
+    },
+    "6211LX003": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=3095&pt=of"
+    },
+    "6211LX004": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4553&pt=of"
+    },
+    "6211LX005": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9714&pt=of"
+    },
+    "6211LX006": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4134&pt=of"
+    },
+    "6211LX007": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3608&pt=of"
+    },
+    "6211LX008": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3945&pt=of"
+    },
+    "6211LX009": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3978&pt=of"
+    },
+    "6211LX037": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2842&pt=of"
+    },
+    "6211LX051": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2765&pt=of"
+    },
+    "6211LX064": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1594&pt=of"
+    },
+    "6211LX065": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1615&pt=of"
+    },
+    "6211LX097": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30601&pt=of"
+    },
+    "6211LX098": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30625&pt=of"
+    },
+    "6211LX099": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31540&pt=of"
+    },
+    "6211LX100": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41726&pt=of"
+    },
+    "6211LX101": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42002&pt=of"
+    },
+    "6211LX102": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42387&pt=of"
+    },
+    "6211LX104": {
+      "institutionCode": "111968775",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42536&pt=of"
+    },
+    "6211MX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4156&pt=of"
+    },
+    "6211MX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2157&pt=of"
+    },
+    "6211MX003": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4125&pt=of"
+    },
+    "6211MX024": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3410&pt=of"
+    },
+    "6211MX037": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4195&pt=of"
+    },
+    "6211MX038": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4019&pt=of"
+    },
+    "6211NX003": {
+      "institutionCode": "111966048",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1611&pt=of"
+    },
+    "6211NX004": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1519&pt=of"
+    },
+    "6211NX005": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4299&pt=of"
+    },
+    "6211NX017": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4309&pt=of"
+    },
+    "6211NX025": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9661&pt=of"
+    },
+    "6211NX028": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4335&pt=of"
+    },
+    "6211NX050": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3611&pt=of"
+    },
+    "6211NX051": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=4314&pt=of"
+    },
+    "6211NX053": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=4306&pt=of"
+    },
+    "6211NX054": {
+      "institutionCode": "211951150",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3580&pt=of"
+    },
+    "6211NX065": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30379&pt=of"
+    },
+    "6211NX067": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42402&pt=of"
+    },
+    "6211PX001": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3193&pt=of"
+    },
+    "6211PX003": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3195&pt=of"
+    },
+    "6211PX004": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1690&pt=of"
+    },
+    "6211PX005": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3057&pt=of"
+    },
+    "6211PX006": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1620&pt=of"
+    },
+    "6211PX007": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1556&pt=of"
+    },
+    "6211PX008": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1571&pt=of"
+    },
+    "6211PX009": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=ProgEn&key=1557&pt=of"
+    },
+    "6211PX010": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1723&pt=of"
+    },
+    "6211PX027": {
+      "institutionCode": "111950396",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3509&pt=of"
+    },
+    "6211PX037": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41733&pt=of"
+    },
+    "6211PX038": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42136&pt=of"
+    },
+    "6211PX039": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42144&pt=of"
+    },
+    "6211PX042": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42430&pt=of"
+    },
+    "6211RX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3511&pt=of"
+    },
+    "6211SX001": {
+      "institutionCode": "211959040",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30679&pt=of"
+    },
+    "6213AX001": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9372&pt=of"
+    },
+    "6213PX001": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=30377&pt=of"
+    },
+    "6214KX006": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=31570&pt=of"
+    },
+    "6214KX007": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=41721&pt=of"
+    },
+    "6281EX005": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42530&pt=of"
+    },
+    "6281GX001": {
+      "institutionCode": "111950439",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3500&pt=of"
+    },
+    "6281JX008": {
+      "institutionCode": "300548028",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42361&pt=of"
+    },
+    "6281KX005": {
+      "institutionCode": "111951726",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3133&pt=of"
+    },
+    "6281RX001": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9905&pt=of"
+    },
+    "6281RX002": {
+      "institutionCode": "111951530",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9450&pt=of"
+    },
+    "6283GX001": {
+      "institutionCode": "111950624",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9322&pt=of"
+    },
+    "6285LX001": {
+      "institutionCode": "111963319",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9912&pt=of"
+    },
+    "6310MX010": {
+      "institutionCode": "111950581",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=42466&pt=of"
+    },
+    "7330GX001": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2929&pt=of"
+    },
+    "7330GX002": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2928&pt=of"
+    },
+    "7330GX003": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2927&pt=of"
+    },
+    "7330GX004": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2926&pt=of"
+    },
+    "7330GX005": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3131&pt=of"
+    },
+    "7330GX006": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2925&pt=of"
+    },
+    "7330GX007": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2924&pt=of"
+    },
+    "7330GX008": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2923&pt=of"
+    },
+    "7330GX009": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2922&pt=of"
+    },
+    "7330GX010": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2921&pt=of"
+    },
+    "7330GX011": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2920&pt=of"
+    },
+    "7330GX058": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2871&pt=of"
+    },
+    "7330GX059": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=2870&pt=of"
+    },
+    "7330GX086": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1439&pt=of"
+    },
+    "7330GX088": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1441&pt=of"
+    },
+    "7330GX113": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=1466&pt=of"
+    },
+    "7330GX114": {
+      "institutionCode": "211950810",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=3530&pt=of"
+    },
+    "7330HX014": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9958&pt=of"
+    },
+    "7330HX016": {
+      "institutionCode": "302536989",
+      "url": "https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/_layouts/15/Asw.Aikos.RegisterSearch/ObjectFormResult.aspx?o=PROG&f=Prog&key=9960&pt=of"
+    }
+  },
+  "scope": "Lithuanian universities"
+}

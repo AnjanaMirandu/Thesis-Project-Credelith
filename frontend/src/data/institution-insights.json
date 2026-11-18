@@ -1,0 +1,118 @@
+{
+  "checkedOn": "2026-10-30",
+  "rankingYear": 2026,
+  "rankingPublisher": "Reitingai",
+  "rankingPublishedOn": "2026-04-29",
+  "methodologySource": "https://www.lrytas.lt/lietuvosdiena/svietimas/2026/04/29/news/naujausi-gimnaziju-ir-aukstuju-mokyklu-reitingai-netiketos-rokiruotes-ir-priimtu-sprendimu-padariniai-42218563",
+  "nationalSource": "https://www.lrt.lt/naujienos/svietimas/45/2912423/universitetu-kolegiju-ir-profesiniu-mokyklu-reitingai-kurios-isitaise-virsuneje",
+  "nationalPositions": {
+    "211950810": {
+      "position": 1,
+      "group": "university"
+    },
+    "302536989": {
+      "position": 2,
+      "group": "university"
+    },
+    "111950581": {
+      "position": 3,
+      "group": "university"
+    },
+    "111950396": {
+      "position": 4,
+      "group": "university"
+    },
+    "111950243": {
+      "position": 5,
+      "group": "university"
+    }
+  },
+  "profiles": {
+    "211950810": {
+      "en": "Erasmus+ study and traineeship routes offer international experience, subject to selection and eligibility.",
+      "lt": "„Erasmus+“ studijų ir praktikos galimybės padeda įgyti tarptautinės patirties; taikomos atrankos ir tinkamumo sąlygos.",
+      "source": "https://www.vu.lt/en/students/services-for-students/exchange-opportunities/erasmus"
+    },
+    "302536989": {
+      "en": "The Medical Academy's simulation centre supports practical skills and teamwork in a controlled learning environment.",
+      "lt": "Medicinos akademijos simuliacijų centras padeda ugdyti praktinius ir komandinio darbo įgūdžius kontroliuojamoje mokymosi aplinkoje.",
+      "source": "https://lsmu.lt/en/about-lsmu/structure/general-departments-of-the-university/academic-departments/simulation-centre-of-medical-academy/"
+    },
+    "111950581": {
+      "en": "The academic calendar includes GUIDed career mentoring and subject tutoring; selection and scheduled periods apply.",
+      "lt": "Akademiniame kalendoriuje numatyta GUIDed karjeros mentorystė ir dalykų konsultacijos; taikoma atranka ir nustatyti laikotarpiai.",
+      "source": "https://en.ktu.edu/academic-calendar/"
+    },
+    "111950396": {
+      "en": "Minor-study routes let eligible first-cycle and integrated-study students combine their main subject with another field under the published study rules.",
+      "lt": "Gretutinės studijos leidžia tinkamiems pirmosios pakopos ir vientisųjų studijų studentams derinti pagrindinę kryptį su kita sritimi pagal paskelbtą studijų tvarką.",
+      "source": "https://www.vdu.lt/wp-content/uploads/2022/02/VMU-DESCRIPTION-OF-PROCEDURE-FOR-ORGANIZATION-OF-MINOR-STUDIES.pdf"
+    },
+    "111950243": {
+      "en": "LinkMenų fabrikas offers prototyping workshops to registered students after safety induction; reservations and material conditions apply.",
+      "lt": "„LinkMenų fabrikas“ registruotiems studentams po saugos instruktažo suteikia prototipavimo dirbtuvių galimybes; taikomos rezervavimo ir medžiagų naudojimo sąlygos.",
+      "source": "https://vilniustech.lt/en/linkmenu-fabrikas/students/workshop-reservation/prototyping-workshops/"
+    },
+    "211951150": {
+      "en": "EU-CONEXUS minor-study options connect coastal development and the blue economy with international learning opportunities on eligible programmes.",
+      "lt": "EU-CONEXUS gretutinių studijų galimybės susieja pakrančių plėtrą ir mėlynąją ekonomiką su tarptautiniu mokymusi tinkamose programose.",
+      "source": "https://www.ku.lt/uploads/documents/files/Studies_guidebook-2025-07_digital.pdf"
+    },
+    "111951726": {
+      "en": "The Career Centre publishes job and internship opportunities for students.",
+      "lt": "Karjeros centras studentams skelbia darbo ir praktikos pasiūlymus.",
+      "source": "https://www.mruni.eu/en/career-centre/career-opportunities/"
+    },
+    "111951530": {
+      "en": "Erasmus+ mobility and sports-science partnerships support international study opportunities; selection and programme conditions apply.",
+      "lt": "„Erasmus+“ mobilumas ir sporto mokslo partnerystės suteikia tarptautinių studijų galimybių; taikomos atrankos ir programų sąlygos.",
+      "source": "https://www.lsu.lt/salies-aukstuju-mokyklu-reitingas-lsu-issiskyre-tarptautiskumu-ir-sekmingomis-absolventu-karjeromis/"
+    },
+    "111950624": {
+      "en": "Specialist music, theatre, dance and film education includes a National Film School and film-studio facilities.",
+      "lt": "Specializuotas muzikos, teatro, šokio ir kino studijas papildo Nacionalinė kino mokykla ir kino studijos infrastruktūra.",
+      "source": "https://lmta.lt/wp-content/uploads/2024/10/stojanciojo-gidas_eng.pdf"
+    },
+    "111950439": {
+      "en": "Art and design education is organised across faculties in Vilnius, Kaunas, Klaipėda and Telšiai, with discipline-specific study and exchange options.",
+      "lt": "Dailės ir dizaino studijos vyksta Vilniaus, Kauno, Klaipėdos ir Telšių fakultetuose, siūlant atskirų krypčių studijų ir mainų galimybes.",
+      "source": "https://www.vda.lt/uploads/documents/files/Practical%20information%281%29.pdf"
+    },
+    "111963319": {
+      "en": "A business and management university with AACSB accreditation, as reported on its official website.",
+      "lt": "Verslo ir vadybos universitetas, kurio oficialioje svetainėje nurodoma AACSB akreditacija.",
+      "source": "https://www.ism.lt/en/"
+    },
+    "111968775": {
+      "en": "Practitioner lecturers and industry partners connect studies with business contexts, visits and internship opportunities; availability varies.",
+      "lt": "Dėstytojai praktikai ir verslo partneriai sieja studijas su verslo situacijomis, vizitais ir praktikos galimybėmis; jų prieinamumas skiriasi.",
+      "source": "https://ksu.lt/en/about-us/why-ksu/"
+    },
+    "300548028": {
+      "en": "Eligible programmes offer high- and low-residence routes, including online learning combined with in-person meetings.",
+      "lt": "Atitinkamose programose siūlomos nuolatinio ir mažesnio kontaktinio intensyvumo studijos, derinant mokymąsi internetu su susitikimais gyvai.",
+      "source": "https://en.ehuniversity.lt/academics/"
+    },
+    "111966048": {
+      "en": "English-language instruction combines a multidisciplinary liberal-arts core with international exchange options.",
+      "lt": "Studijos anglų kalba derinamos su tarpdalykiniu laisvųjų menų pagrindu ir tarptautinių mainų galimybėmis.",
+      "source": "https://lcc.lt/assets/lcc_gib_digital_apr_2026_pdf.pdf"
+    },
+    "300975749": {
+      "en": "A Vilnius-based branch of the University of Białystok with economics, European studies and informatics routes.",
+      "lt": "Vilniuje veikiantis Balstogės universiteto filialas, siūlantis ekonomikos, Europos studijų ir informatikos studijų kryptis.",
+      "source": "https://wilno.uwb.edu.pl/en/branch/about-us/about-us"
+    },
+    "211959040": {
+      "en": "Combines university education with officer training; specialist military admission conditions apply.",
+      "lt": "Universitetinis išsilavinimas derinamas su karininko rengimu; taikomos specialios karinio priėmimo sąlygos.",
+      "source": "https://forum.lka.lt/lt/kontaktai/"
+    },
+    "111963080": {
+      "en": "Specialist philosophy and theology formation includes biblical-language study; vocational admission conditions apply.",
+      "lt": "Specializuotas filosofinis ir teologinis ugdymas apima biblinių kalbų studijas; taikomos pašaukimo ir priėmimo sąlygos.",
+      "source": "https://www.seminarija.lt/index.php?id=22"
+    }
+  },
+  "scope": "Lithuanian universities"
+}

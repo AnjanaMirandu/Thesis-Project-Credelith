@@ -1,0 +1,22 @@
+.git
+.agents
+.codex
+.aws
+.openai
+.neon
+.thesis-review
+.npm-cache
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+**/*.sqlite*
+**/*.log
+**/__pycache__
+ApointmentBooking
+College System - Professor Fixes
+mysql-feedback-fixture
+publish-prep
+School Portal Review.md
+Thesis Project Review.md
+skills-lock.json

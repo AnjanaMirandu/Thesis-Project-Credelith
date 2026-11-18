@@ -1,0 +1,17 @@
+.brand { gap: 10px; }
+.brand-emblem { display: block; width: 54px; height: 54px; flex-shrink: 0; object-fit: contain; }
+.brand .brand-copy { display: grid; gap: 4px; }
+.brand .brand-wordmark { font-size: 23px; line-height: 1.15; font-weight: 750; letter-spacing: -.045em; color: var(--ink); }
+.brand .brand-copy>small { font-size: 10px; line-height: 1.5; letter-spacing: .005em; color: var(--muted); }
+.brand-footer { width: fit-content; gap: 8px; }
+.brand-footer .brand-emblem { width: 32px; height: 32px; }
+.brand-footer .brand-wordmark { font-size: 18px; }
+.site-footer>div { gap: 10px; }
+@media (max-width: 580px) {
+  .brand { gap: 8px; }
+  .brand-emblem { width: 40px; height: 40px; }
+  .brand .brand-wordmark { font-size: 19px; }
+  .brand .brand-copy>small { font-size: 9px; }
+  .brand-footer .brand-emblem { width: 29px; height: 29px; }
+  .brand-footer .brand-wordmark { font-size: 17px; }
+}

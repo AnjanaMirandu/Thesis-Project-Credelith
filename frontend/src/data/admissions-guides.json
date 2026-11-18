@@ -1,0 +1,23 @@
+{
+  "checkedOn": "2026-11-04",
+  "scope": "Official institution-level admissions guidance, not programme-specific application forms or confirmed open intakes.",
+  "institutions": {
+    "111963319": {"url":"https://www.ism.lt/en/admission/","language":"English"},
+    "111968775": {"url":"https://ksu.lt/en/admission-2027/","language":"English"},
+    "300975749": {"url":"https://wilno.uwb.edu.pl/kandydat/rekrutacja","language":"Polish"},
+    "211959040": {"url":"https://www.lka.lt/kaip-istoti/","language":"Lithuanian","specialist":true},
+    "111950581": {"url":"https://admissions.ktu.edu/","language":"English"},
+    "211951150": {"url":"https://www.ku.lt/en/studies-admission/admission/application-procedure/application-procedure-for-degree-students-and-recognition-of-previous-education","language":"English"},
+    "111950624": {"url":"https://old.lmta.lt/lt/stojantiesiems/","language":"Lithuanian","notice":"The academy's official site redirects admissions guidance to this legacy domain. Confirm the current intake with the academy."},
+    "111951530": {"url":"https://www.lsu.lt/en/admission/admission-degree-students/","language":"English"},
+    "302536989": {"url":"https://lsmu.lt/en/admission/admission-process/","language":"English"},
+    "111951726": {"url":"https://www.mruni.eu/en/admission_procedure/","language":"English"},
+    "300548028": {"url":"https://en.ehuniversity.lt/admissions/","language":"English"},
+    "111966048": {"url":"https://www.lcc.lt/visit-lcc","language":"English"},
+    "111950439": {"url":"https://www.vda.lt/en/admission/how-to-apply","language":"English"},
+    "111950243": {"url":"https://vilniustech.lt/en/international-students/full-time-students/application-procedure/","language":"English"},
+    "111963080": {"url":"https://www.seminarija.lt/index.php?id=26","language":"Lithuanian","specialist":true},
+    "211950810": {"url":"https://www.vu.lt/en/admissions","language":"English"},
+    "111950396": {"url":"https://www.vdu.lt/en/studies/degree-studies/","language":"English"}
+  }
+}

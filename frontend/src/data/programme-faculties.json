@@ -1,0 +1,1184 @@
+{
+  "checkedAt": "2026-10-29",
+  "mappingMethod": "Unique exact title, institution and cycle matched to an explicitly grouped institutional list",
+  "ambiguousExcluded": 3,
+  "programmes": {
+    "6121DX009": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/biochemija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX001": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/chemija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX009": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/geografija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX008": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/geologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX015": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kartografija-ir-geografines-informacijos-sistemos",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX010": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/klimatologija-ir-hidrologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kosmetine-chemija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX002": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/nanomedziagu-chemija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121LX073": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/apskaita-ir-auditas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX015": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/ekonomika-ir-finansai",
+      "checkedAt": "2026-10-29"
+    },
+    "6121LX072": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/globali-rinkodara",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX074": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kiekybine-ekonomika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121LX017": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/vadyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6121LX019": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/verslas-ir-teise",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX014": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/anglu-filologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX017": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/germanistika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX019": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/ispanu-filologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX018": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/italu-filologija-anglu-k",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX021": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/lietuviu-filologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX016": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/prancuzu-filologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX033": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/filosofija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX029": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kriminologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX027": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX019": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/socialine-politika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/socialinis-darbas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX018": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/sociologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX079": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/tvarumas-ir-ateities-visuomenes",
+      "checkedAt": "2026-10-29"
+    },
+    "6121MX065": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/vaikystes-pedagogika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX005": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/aukstuju-technologiju-fizika-ir-verslas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121EX001": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/elektronika-ir-telekomunikaciju-technologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/fizika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121FX012": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/sviesos-technologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6121CX018": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/aplinkotyra-ir-aplinkosauga",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX003": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/biologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX005": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/genetika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX006": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/mikrobiologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX007": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/molekuline-biologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121FX013": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/molekuline-biotechnologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX008": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/neurobiofizika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX032": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/archeologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX030": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/istorija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX031": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kulturos-istorija-ir-antropologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX026": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/audiovizualinis-vertimas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX016": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/ekonomika-ir-vadyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6121LX016": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/finansu-analitika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX003": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/informacijos-sistemos-ir-kibernetine-sauga-anglu-kalba",
+      "checkedAt": "2026-10-29"
+    },
+    "6123NX001": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kalba-ir-dirbtinio-intelekto-valdymas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121NX023": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/lietuviu-filologija-ir-reklama",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX034": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/marketingo-technologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX081": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/inovatyvi-komunikacija-ir-antrepreneryste",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX026": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kurybos-komunikacija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX024": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/leidyba-ir-reklama",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX022": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/verslo-informacijos-vadyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX025": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/zurnalistika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX007": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/bioinformatika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121AX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/duomenu-mokslas",
+      "checkedAt": "2026-10-29"
+    },
+    "6121AX002": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/finansu-ir-draudimo-matematika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX005": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/informacines-technologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX008": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/informaciniu-sistemu-inzinerija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121BX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/informatika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121AX001": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/matematika-ir-matematikos-taikymai",
+      "checkedAt": "2026-10-29"
+    },
+    "6121AX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/verslo-duomenu-analitika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX021": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/akuserija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX014": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/ergoterapija",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX006": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/farmacija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX013": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/kineziterapija",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/medicina",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX005": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/odontologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/optometrija",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX019": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/slauga",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX012": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/visuomenes-sveikata",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX077": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/globaliu-issukiu-politika",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX017": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/politikos-mokslai",
+      "checkedAt": "2026-10-29"
+    },
+    "6011KX002": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Law",
+      "facultySource": "https://www.vu.lt/stojantiesiems/bakalauro",
+      "programmeSource": "/stojantiesiems/bakalauro/teise-sesijines",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/chemija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211FX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/farmacine-chemija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX028": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/geografija-ir-teritoriju-planavimas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX009": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/geologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX013": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/kartografija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX012": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/klimato-sistemos-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Chemistry and Geosciences",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/nanomedziagu-chemija-ir-antrepreneryste",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX097": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/apskaita-ir-finansu-valdymas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX013": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/ekonomine-analitika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX014": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/finansai-ir-bankininkyste-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX088": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/globalus-verslas-ir-ekonomika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX024": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/rinkodara-ir-integruota-komunikacija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX016": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/strategijos-ekonomika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX017": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/strateginis-informaciniu-sistemu-valdymas-anglu-kalba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX015": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/verslo-procesu-valdymas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX027": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Economics and Business Administration",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/zmogiskuju-istekliu-valdymas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX021": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/dalykine-teises-kalba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX018": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/klasikines-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philology",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/semiotika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX036": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/edukacine-ir-vaiko-psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX029": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/filosofija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX039": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/klinikine-psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX038": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/organizacine-psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX026": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/siuolaikines-azijos-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX026": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/socialine-politika-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX024": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/sociologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX037": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/sveikatos-psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX025": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/taikomoji-ir-teorine-kriminologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX035": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Philosophy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/teises-psichologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX005": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/chemine-fizika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211EX001": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/elektronika-ir-telekomunikaciju-technologijos-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211FX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/fotonika-ir-nanotechnologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX006": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/lazerine-fizika-ir-optines-technologijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211FX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/lazerine-technologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX008": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Physics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/teorine-fizika-ir-astrofizika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211CX011": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/aplinkotyra-ir-aplinkotvarka",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX010": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/biochemija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX009": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/biofizika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX003": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/biologine-ivairove",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX006": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/genetika-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX007": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/mikrobiologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX008": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/molekuline-biologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211FX021": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/molekuline-biotechnologija-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211DX004": {
+      "institutionCode": "211950810",
+      "faculty": "Life Sciences Center",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/neurobiologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX028": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/archeologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX027": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/istorija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX058": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of History",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/kulturos-paveldo-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX025": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/audiovizualinis-vertimas-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211NX022": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/lietuviu-literatura-ir-kurybinis-rasymas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX023": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/marketingas-ir-pardavimu-vadyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX020": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/meno-vadyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211LX019": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tarptautinio-verslo-vadyba-anglu-kalba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX104": {
+      "institutionCode": "211950810",
+      "faculty": "Kaunas Faculty",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tvariuju-finansu-ekonomika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX032": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/analitine-zurnalistika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX033": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/komunikacijos-mokslai",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX092": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/medijos-ir-skaitmenine-leidyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX031": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/rysiai-su-visuomene",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX034": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tarptautine-komunikacija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX030": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Communication",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/ziniu-vadyba-ir-lyderyste",
+      "checkedAt": "2026-10-29"
+    },
+    "6211AX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/duomenu-mokslas-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211AX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/finansu-ir-draudimo-matematika-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211BX003": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/informatika-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211BX004": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/kompiuterinis-modeliavimas",
+      "checkedAt": "2026-10-29"
+    },
+    "6211BX006": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/programu-sistemos-2",
+      "checkedAt": "2026-10-29"
+    },
+    "6283BX001": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Mathematics and Informatics",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tarptautinis-kibernetinis-saugumas-ir-kibernetine-zvalgyba",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX014": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/medicinos-biologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX015": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/medicinos-genetika",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX020": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/reabilitacija",
+      "checkedAt": "2026-10-29"
+    },
+    "6213GX002": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/sistemu-biologija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX012": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/visuomenes-sveikata-1",
+      "checkedAt": "2026-10-29"
+    },
+    "6211MX018": {
+      "institutionCode": "211950810",
+      "faculty": "Šiauliai Academy",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/edukologija-2",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX018": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/politika-ir-medijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX019": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/rytu-europos-ir-rusijos-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX023": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/siuolaikines-politikos-studijos",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX020": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tarptautiniai-santykiai-ir-diplomatija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX021": {
+      "institutionCode": "211950810",
+      "faculty": "Institute of International Relations and Political Science",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/viesosios-politikos-analize",
+      "checkedAt": "2026-10-29"
+    },
+    "6211KX002": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Law",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/baudziamoji-justicija",
+      "checkedAt": "2026-10-29"
+    },
+    "6211KX019": {
+      "institutionCode": "211950810",
+      "faculty": "Faculty of Law",
+      "facultySource": "https://www.vu.lt/stojantiesiems/magistranturos",
+      "programmeSource": "/stojantiesiems/magistranturos/tarptautine-teise-ir-zmogaus-teises",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX001": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-medicine-integrated-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX002": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-medical-and-veterinary-genetics-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121DX001": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Medicine",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-medical-and-veterinary-biochemistry-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX003": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Pharmacy",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-pharmacy-integrated-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX006": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Nursing",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/2026/09/LSMU-nursing-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX009": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Nursing",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-occupational-therapy-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX008": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Nursing",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-physiotherapy-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121JX003": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Public Health",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-health-psychology-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6121GX010": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Public Health",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-public-health-first-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6211JX003": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Public Health",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-clinical-health-psychology-second-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX005": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Public Health",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-applied-public-health-second-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6211GX006": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Public Health",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-lifestyle-medicine-second-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6011GX002": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Odontology",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-odontology-integrated-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6011HX001": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Veterinary Medicine",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-veterinary-medicine-integrtaed-full-time-study-programme-2026-2027-m.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6211IX003": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Animal Science",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-animal-and-human-interaction-second-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    },
+    "6211IX002": {
+      "institutionCode": "302536989",
+      "faculty": "Faculty of Animal Science",
+      "facultySource": "https://lsmu.lt/en/for-students/academic-information/",
+      "programmeSource": "https://lsmu.lt/wp-content/uploads/LSMU-animal-science-second-cycle-full-time-study-programme-2026-2027-y.-study-plan.pdf",
+      "checkedAt": "2026-10-29"
+    }
+  },
+  "scope": "Lithuanian universities"
+}

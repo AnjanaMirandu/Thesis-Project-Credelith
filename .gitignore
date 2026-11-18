@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+.thesis-review/
+.npm-cache/
+*.log
+.neon
+.vercel/
+.agents/
+.codex/
+.aws/
+.openai/
+__pycache__/
+*.pyc
+ApointmentBooking/
+College System - Professor Fixes/
+mysql-feedback-fixture/
+publish-prep/
+School Portal Review.md
+Thesis Project Review.md
+skills-lock.json
+docs/local-review-*.md
+docs/neon-agent-setup.md

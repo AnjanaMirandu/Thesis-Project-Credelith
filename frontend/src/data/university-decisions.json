@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "checkedOn": "2026-11-07",
+  "currency": "EUR",
+  "feeSources": {
+    "ism": {"url":"https://elearning.ism.lt/pluginfile.php/42236/coursecat/description/Study%20pricelist%20for%202026-2027%20AY.xlsx20251204.pdf","publisher":"ISM University of Management and Economics","academicYear":"2026/2027","period":"semester"},
+    "ksu-business": {"url":"https://ksu.lt/en/bachelor-studies/business-management/","publisher":"Kazimieras Simonavičius University","academicYear":null,"period":"year","programmeTitle":"Business Management"},
+    "ksu-international": {"url":"https://ksu.lt/en/bachelor-studies/business-management/","publisher":"Kazimieras Simonavičius University","academicYear":null,"period":"unspecified"},
+    "branch": {"url":"https://wilno.uwb.edu.pl/student/zasady-platnosci","publisher":"University of Białystok Vilnius Branch","academicYear":"2026/2027","period":"year"},
+    "ktu-bachelor": {"url":"https://admissions.ktu.edu/bachelor/","publisher":"Kaunas University of Technology","academicYear":"2026/2027","period":"year"},
+    "ktu-master": {"url":"https://admissions.ktu.edu/master/","publisher":"Kaunas University of Technology","academicYear":"2025/2026","period":"year"},
+    "ku-informatics": {"url":"https://www.ku.lt/en/bachelors-degree/fall-intake/informatics","publisher":"Klaipėda University","academicYear":null,"period":"unspecified","programmeTitle":"Informatics"},
+    "lmta": {"url":"https://old.lmta.lt/en/english-lmta-welcomes-foreign-students/english-studies/english-tution-fees/","publisher":"Lithuanian Academy of Music and Theatre","academicYear":"2026 entry","period":"year"},
+    "lsu": {"url":"https://www.lsu.lt/en/admission/admission-degree-students/tuition-fees/","publisher":"Lithuanian Sports University","academicYear":"2026/2027","period":"unspecified"},
+    "lsu-physiotherapy": {"url":"https://www.lsu.lt/en/studies/study-programmes/undergraduate-bachelors-degree-studies/bachelors-degree-physiotherapy/","publisher":"Lithuanian Sports University","academicYear":"2026/2027","period":"year"},
+    "lsmu": {"url":"https://lsmu.lt/en/admission/tuition-fees/","publisher":"Lithuanian University of Health Sciences","academicYear":"2026/2027","period":"year"},
+    "mru": {"url":"https://www.mruni.eu/en/admission_procedure/fees/","publisher":"Mykolas Romeris University","academicYear":"2026/2027","period":"year"},
+    "ehu": {"url":"https://en.ehuniversity.lt/admissions/finance-conditions/tuition-fees/","publisher":"European Humanities University","academicYear":"2026 entry","period":"semester"},
+    "lcc": {"url":"https://www.lcc.lt/tuition-and-fees","publisher":"LCC International University","academicYear":"2026/2027","period":"year"},
+    "vilniustech": {"url":"https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/","publisher":"VILNIUS TECH","academicYear":"2026/2027","period":"year"},
+    "vu-bachelor": {"url":"https://www.vu.lt/en/studies/bachelor-studies/software-engineering","publisher":"Vilnius University","academicYear":null,"period":"year","programmeTitle":"Software Engineering"},
+    "vu-master": {"url":"https://www.vu.lt/en/studies/master-studies/software-engineering-1","publisher":"Vilnius University","academicYear":null,"period":"year","programmeTitle":"Software Engineering"},
+    "vmu-informatics": {"url":"https://studyin.lt/programs/informatics-systems/","publisher":"Study in Lithuania national information centre","academicYear":null,"period":"unspecified","programmeTitle":"Informatics Systems"}
+  },
+  "institutions": {
+    "111963319": {
+      "tuitionUrl":"https://elearning.ism.lt/pluginfile.php/42236/coursecat/description/Study%20pricelist%20for%202026-2027%20AY.xlsx20251204.pdf",
+      "fees":[
+        {"source":"ism","scope":"level-range","levels":["Bachelor"],"min":3570,"max":4165,"audience":"Published BS programmes"},
+        {"source":"ism","scope":"programme","levels":["Bachelor"],"programmes":["6121LX008","6121JX012","6123JX001","6121LX006","6121LX009"],"min":3570,"max":3570,"audience":"Published BS programmes"},
+        {"source":"ism","scope":"programme","levels":["Bachelor"],"programmes":["6121LX075"],"min":4165,"max":4165,"audience":"Published BS programmes"},
+        {"source":"ism","scope":"level-range","levels":["Master"],"min":3450,"max":4600,"audience":"EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."},
+        {"source":"ism","scope":"level-range","levels":["Master"],"min":3675,"max":4900,"audience":"Non-EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."},
+        {"source":"ism","scope":"programme","levels":["Master"],"programmes":["6211LX006","6211JX008"],"min":3450,"max":3450,"audience":"EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."},
+        {"source":"ism","scope":"programme","levels":["Master"],"programmes":["6211LX006","6211JX008"],"min":3675,"max":3675,"audience":"Non-EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."},
+        {"source":"ism","scope":"programme","levels":["Master"],"programmes":["6211LX007","6211LX099","6211LX100"],"min":4600,"max":4600,"audience":"EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."},
+        {"source":"ism","scope":"programme","levels":["Master"],"programmes":["6211LX007","6211LX099","6211LX100"],"min":4900,"max":4900,"audience":"Non-EU/EEA/EFTA and Ukrainian citizens","note":"The source also lists Ukrainian citizens in its other MSc category. Confirm the applicable category with ISM."}
+      ],
+      "globalRank":null,
+      "rating":{"score":4.7,"scale":5,"reviewCount":39,"source":"https://www.mastersportal.com/universities/542/ism-university-of-management-and-economics.html"}
+    },
+    "111968775": {
+      "tuitionUrl":"https://ksu.lt/en/admission-2027/",
+      "fees":[
+        {"source":"ksu-business","scope":"programme","levels":["Bachelor"],"programmes":["6121LX070"],"min":3800,"max":3800,"audience":"Lithuanian citizens; on-campus route"},
+        {"source":"ksu-international","scope":"programme","levels":["Bachelor"],"programmes":["6121LX070"],"min":4500,"max":4500,"audience":"Foreign EU and non-EU citizens; English on-campus route"}
+      ],
+      "globalRank":null,
+      "rating":{"score":4.4,"scale":5,"reviewCount":5,"source":"https://www.mastersportal.com/universities/9366/kazimieras-simonavicius-university.html"}
+    },
+    "300975749": {
+      "tuitionUrl":"https://wilno.uwb.edu.pl/student/zasady-platnosci",
+      "fees":[{"source":"branch","scope":"institution-charge","levels":[],"min":700,"max":700,"audience":"Students who began at the Vilnius branch in 2026","note":"Published annual study charge for this entrant cohort. Confirm eligibility and any additional tuition with the branch."}],
+      "globalRank":null,"rating":null,
+      "note":"A parent university ranking or rating is not assigned to its Vilnius branch."
+    },
+    "211959040": {"tuitionUrl":"https://www.lka.lt/kaip-istoti/","fees":[],"globalRank":null,"rating":null,"note":"Specialist admission and funding conditions apply. Confirm costs directly with the institution."},
+    "111950581": {
+      "tuitionUrl":"https://admissions.ktu.edu/bachelor/",
+      "fees":[
+        {"source":"ktu-bachelor","scope":"level-range","levels":["Bachelor"],"min":3250,"max":4201,"audience":"Published full-time fee-paying study fields","note":"The annual charge depends on the programme and planned credits."},
+        {"source":"ktu-bachelor","scope":"level-range","levels":["Integrated master"],"min":5676,"max":6985,"audience":"Integrated architecture route","note":"First 240 credits: EUR 5,676 per year; final 60 credits: EUR 6,985 per year."},
+        {"source":"ktu-master","scope":"level-range","levels":["Master"],"min":4690,"max":7116,"audience":"Published fee-paying Master's study fields","note":"This source still labels its table 2025/2026. Confirm the fee for a later entrant cohort."}
+      ],
+      "globalRank":{"publisher":"QS","edition":2027,"rank":"=696","source":"https://www.topuniversities.com/universities/kaunas-university-technology"},
+      "rating":{"score":4.5,"scale":5,"reviewCount":100,"source":"https://www.mastersportal.com/universities/349/kaunas-university-of-technology.html"}
+    },
+    "211951150": {
+      "tuitionUrl":"https://www.ku.lt/en/bachelors-degree/fall-intake/informatics",
+      "fees":[{"source":"ku-informatics","scope":"programme","levels":["Bachelor"],"programmes":["6121BX028"],"min":4201,"max":4201,"audience":"Published Informatics admissions offer"}],
+      "globalRank":null,
+      "rating":{"score":4.2,"scale":5,"reviewCount":13,"source":"https://www.mastersportal.com/universities/439/klaipeda-university.html"}
+    },
+    "111950624": {
+      "tuitionUrl":"https://old.lmta.lt/en/english-lmta-welcomes-foreign-students/english-studies/english-tution-fees/",
+      "fees":[
+        {"source":"lmta","scope":"level-range","levels":["Bachelor"],"min":5676,"max":9184,"audience":"Listed English-taught fee-paying routes","note":"Published annual amounts are before any first-semester discount."},
+        {"source":"lmta","scope":"programme","levels":["Bachelor"],"programmes":["6121PX010","6121PX005"],"min":9184,"max":9184,"audience":"Listed English-taught fee-paying routes","note":"Published annual amounts are before any first-semester discount."},
+        {"source":"lmta","scope":"programme","levels":["Master"],"programmes":["6211PX001","6211PX004"],"min":10624,"max":10624,"audience":"Listed English-taught fee-paying routes","note":"Published annual amounts are before any first-semester discount."}
+      ],
+      "globalRank":null,
+      "rating":{"score":null,"scale":5,"reviewCount":0,"source":"https://www.mastersportal.com/universities/1844/lithuanian-academy-of-music-and-theatre.html"}
+    },
+    "111951530": {
+      "tuitionUrl":"https://www.lsu.lt/en/admission/admission-degree-students/tuition-fees/",
+      "fees":[
+        {"source":"lsu","scope":"level-range","levels":["Bachelor"],"min":3630,"max":5555,"audience":"Programmes listed in the international admissions fee table"},
+        {"source":"lsu","scope":"level-range","levels":["Master"],"min":2000,"max":4450,"audience":"Programmes listed in the international admissions fee table"},
+        {"source":"lsu-physiotherapy","scope":"programme","levels":["Bachelor"],"programmes":["6121GX003"],"min":4576,"max":4576,"audience":"English-taught Physiotherapy route"}
+      ],
+      "globalRank":null,
+      "rating":{"score":4.6,"scale":5,"reviewCount":12,"source":"https://www.mastersportal.com/universities/1339/lithuanian-sports-university.html"}
+    },
+    "302536989": {
+      "tuitionUrl":"https://lsmu.lt/en/admission/tuition-fees/",
+      "fees":[
+        {"source":"lsmu","scope":"level-range","levels":["Bachelor"],"min":4201,"max":4300,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"level-range","levels":["Master"],"min":5641,"max":7116,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"level-range","levels":["Integrated master"],"min":5600,"max":14100,"audience":"Listed international admissions routes","note":"Integrated-programme fees can increase in later study years."},
+        {"source":"lsmu","scope":"programme","levels":["Bachelor"],"programmes":["6121GX006"],"min":4300,"max":4300,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"programme","levels":["Bachelor"],"programmes":["6121GX009","6121JX003","6121GX008","6121GX005","6121DX002","6121DX001"],"min":4201,"max":4201,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"programme","levels":["Master"],"programmes":["6211GX005","6211GX006","6211IX002","6211JX003"],"min":5641,"max":5641,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"programme","levels":["Master"],"programmes":["6211GX004"],"min":7116,"max":7116,"audience":"Listed international admissions routes"},
+        {"source":"lsmu","scope":"programme","levels":["Integrated master"],"programmes":["6011GX001"],"min":12800,"max":13300,"audience":"Listed international admissions routes","note":"Years 1–3: EUR 12,800 per year; years 4–6: EUR 13,300 per year."},
+        {"source":"lsmu","scope":"programme","levels":["Integrated master"],"programmes":["6011HX001"],"min":9200,"max":10700,"audience":"Listed international admissions routes","note":"Years 1–3: EUR 9,200 per year; years 4–6: EUR 10,700 per year."},
+        {"source":"lsmu","scope":"programme","levels":["Integrated master"],"programmes":["6011GX002"],"min":13600,"max":14100,"audience":"Listed international admissions routes","note":"Years 1–3: EUR 13,600 per year; years 4–5: EUR 14,100 per year."},
+        {"source":"lsmu","scope":"programme","levels":["Integrated master"],"programmes":["6011GX003"],"min":5600,"max":5700,"audience":"Listed international admissions routes","note":"Years 1–3: EUR 5,600 per year; years 4–5: EUR 5,700 per year."}
+      ],
+      "globalRank":{"publisher":"THE","edition":2027,"rank":"1001-1200","source":"https://www.timeshighereducation.com/world-university-rankings/lithuanian-university-health-sciences"},
+      "rating":{"score":4.3,"scale":5,"reviewCount":44,"source":"https://www.mastersportal.com/universities/1922/lithuanian-university-of-health-sciences.html"}
+    },
+    "111951726": {
+      "tuitionUrl":"https://www.mruni.eu/en/admission_procedure/fees/",
+      "fees":[
+        {"source":"mru","scope":"level-range","levels":["Bachelor"],"min":3250,"max":4200,"audience":"EU and non-EU fee-paying routes","note":"Joint-route charges at a partner university may be additional."},
+        {"source":"mru","scope":"level-range","levels":["Master"],"min":3518,"max":4984,"audience":"EU and non-EU fee-paying routes","note":"Joint-route charges at a partner university may be additional."},
+        {"source":"mru","scope":"programme","levels":["Bachelor"],"programmes":["6121LX078"],"min":3250,"max":3250,"audience":"EU and non-EU fee-paying routes"}
+      ],
+      "globalRank":{"publisher":"QS","edition":2027,"rank":"1001-1200","source":"https://www.topuniversities.com/universities/mykolas-romeris-university"},
+      "rating":{"score":4.5,"scale":5,"reviewCount":100,"source":"https://www.mastersportal.com/universities/359/mykolas-romeris-university.html"}
+    },
+    "300548028": {
+      "tuitionUrl":"https://en.ehuniversity.lt/admissions/finance-conditions/tuition-fees/",
+      "fees":[
+        {"source":"ehu","scope":"level-range","levels":["Bachelor"],"min":1450,"max":1850,"audience":"Belarusian citizens/permanent residents; higher-residence BA"},
+        {"source":"ehu","scope":"level-range","levels":["Bachelor"],"min":1800,"max":2180,"audience":"Other citizens; higher-residence BA"},
+        {"source":"ehu","scope":"level-range","levels":["Bachelor"],"min":1160,"max":1300,"audience":"Belarusian citizens/permanent residents; lower-residence BA"},
+        {"source":"ehu","scope":"level-range","levels":["Bachelor"],"min":1300,"max":1560,"audience":"Other citizens; lower-residence BA"},
+        {"source":"ehu","scope":"level-range","levels":["Master"],"min":1570,"max":3750,"audience":"Belarusian citizens/permanent residents; published MA routes"},
+        {"source":"ehu","scope":"level-range","levels":["Master"],"min":2120,"max":3750,"audience":"Other citizens; published MA routes"}
+      ],
+      "globalRank":null,
+      "rating":{"score":4.3,"scale":5,"reviewCount":8,"source":"https://www.mastersportal.com/universities/693/european-humanities-university.html"}
+    },
+    "111966048": {
+      "tuitionUrl":"https://www.lcc.lt/tuition-and-fees",
+      "fees":[{"source":"lcc","scope":"level-rate","levels":["Bachelor"],"min":4290,"max":4290,"audience":"All BA programmes at a 60-ECTS annual load","note":"Tuition only. Housing and other charges are separate; financial aid is assessed separately."}],
+      "globalRank":null,
+      "rating":{"score":4.2,"scale":5,"reviewCount":34,"source":"https://www.mastersportal.com/universities/1114/lcc-international-university.html"}
+    },
+    "111950439": {"tuitionUrl":"https://www.vda.lt/en/admission/tuition-fees","fees":[],"globalRank":null,"rating":null},
+    "111950243": {
+      "tuitionUrl":"https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/",
+      "fees":[
+        {"source":"vilniustech","scope":"level-range","levels":["Bachelor"],"min":3250,"max":4201,"audience":"EU citizens and permanent residents; listed non-architecture university routes"},
+        {"source":"vilniustech","scope":"level-range","levels":["Bachelor"],"min":3950,"max":9000,"audience":"Non-EU applicants; listed university routes","note":"Includes a separately priced dual-degree route. Confirm the fee for your chosen programme."},
+        {"source":"vilniustech","scope":"level-range","levels":["Master"],"min":4690,"max":5641,"audience":"EU citizens and permanent residents; listed Master's routes"},
+        {"source":"vilniustech","scope":"level-range","levels":["Master"],"min":5450,"max":6450,"audience":"Non-EU applicants; listed Master's routes"},
+        {"source":"vilniustech","scope":"level-range","levels":["Integrated master"],"min":6250,"max":7950,"audience":"Non-EU applicants; integrated architecture","note":"Architecture years 1–4: EUR 6,250 per year; year 5: EUR 7,950. The EU architecture amount on the source page is ambiguous and is not imported."}
+      ],
+      "globalRank":{"publisher":"QS","edition":2027,"rank":"791-800","source":"https://www.topuniversities.com/universities/vilnius-tech-vilnius-gediminas-technical-university"},
+      "rating":{"score":4.3,"scale":5,"reviewCount":71,"source":"https://www.mastersportal.com/universities/10427/vilnius-tech.html"}
+    },
+    "111963080": {"tuitionUrl":"https://www.seminarija.lt/index.php?id=26","fees":[],"globalRank":null,"rating":null,"note":"Specialist admission and funding conditions apply. Confirm costs directly with the institution."},
+    "211950810": {
+      "tuitionUrl":"https://www.vu.lt/en/admissions/why-vu/study-costs",
+      "fees":[
+        {"source":"vu-bachelor","scope":"programme","levels":["Bachelor"],"programmes":["6121BX006"],"min":4201,"max":4201,"audience":"EU fee-paying applicants; published English-taught Software Engineering route"},
+        {"source":"vu-bachelor","scope":"programme","levels":["Bachelor"],"programmes":["6121BX006"],"min":4560,"max":4560,"audience":"Non-EU fee-paying applicants; published English-taught Software Engineering route"},
+        {"source":"vu-master","scope":"programme","levels":["Master"],"programmes":["6211BX006"],"min":5641,"max":5641,"audience":"EU fee-paying applicants; published English-taught Software Engineering route"},
+        {"source":"vu-master","scope":"programme","levels":["Master"],"programmes":["6211BX006"],"min":6000,"max":6000,"audience":"Non-EU fee-paying applicants; published English-taught Software Engineering route"}
+      ],
+      "globalRank":{"publisher":"QS","edition":2027,"rank":"=465","source":"https://www.topuniversities.com/universities/vilnius-university"},
+      "rating":{"score":4.2,"scale":5,"reviewCount":74,"source":"https://www.mastersportal.com/universities/355/vilnius-university.html"}
+    },
+    "111950396": {
+      "tuitionUrl":"https://www.vdu.lt/en/studies/degree-studies/tuition-fees/",
+      "fees":[
+        {"source":"vmu-informatics","scope":"programme","levels":["Bachelor"],"programmes":["6121BX016"],"min":4201,"max":4201,"audience":"EU applicants; published Informatics Systems offer"},
+        {"source":"vmu-informatics","scope":"programme","levels":["Bachelor"],"programmes":["6121BX016"],"min":4400,"max":4400,"audience":"Non-EU applicants; published Informatics Systems offer"}
+      ],
+      "globalRank":{"publisher":"QS","edition":2027,"rank":"751-760","source":"https://www.topuniversities.com/universities/vytautas-magnus-university"},
+      "rating":{"score":4.4,"scale":5,"reviewCount":100,"source":"https://www.mastersportal.com/universities/350/vytautas-magnus-university.html"}
+    }
+  }
+}

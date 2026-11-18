@@ -1,0 +1,59 @@
+.decision-summary {border:1px solid var(--line);background:var(--surface-soft);border-radius:12px;margin:17px 0 20px;overflow:hidden}
+.decision-tuition-summary {display:grid;gap:7px;padding:17px 18px;color:var(--muted);font-size:11px;line-height:1.7}
+.decision-caption {font-size:10px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.decision-tuition-summary>strong {font-size:20px;line-height:1.45;letter-spacing:-.025em;font-weight:650;color:var(--brand-hover)}
+.decision-tuition-summary strong small {display:block;font-size:10px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:3px}
+.decision-tuition-summary>.decision-unavailable {font-size:13px;letter-spacing:0;color:var(--muted)}
+.decision-tuition-summary>a {font-weight:600;font-size:11px;justify-self:start}
+.decision-check-date {font-size:10px;color:var(--muted)}
+.decision-measures {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:0;overflow:hidden}
+.decision-summary>.decision-measures {border:0;border-top:1px solid var(--line);border-radius:0}
+.decision-measures>div {padding:17px 18px;min-width:0;display:flex;flex-direction:column;align-items:start;gap:7px}
+.decision-measures>div:nth-child(2) {border-left:1px solid var(--line)}
+.decision-measures dt {color:var(--muted);font-size:10px;line-height:1.7;font-weight:600}
+.decision-measures dd {margin:0;line-height:1.45}
+.decision-value {font-size:22px;font-weight:650;letter-spacing:-.03em;color:var(--ink)}
+.decision-scale {font-size:12px;font-weight:500;color:var(--muted)}
+.decision-star {font-size:17px;color:var(--brand);vertical-align:2px}
+.decision-measures>div>span,.decision-measures a {font-size:10px;line-height:1.75;overflow-wrap:anywhere}
+.decision-measures>div>span {color:var(--muted)}
+.decision-measures a {color:var(--brand);font-weight:600}
+.decision-unavailable {color:var(--muted);font-size:12px!important;font-weight:500;letter-spacing:0;line-height:1.7!important}
+.decision-measures .decision-small-sample {color:var(--brand-hover);background:var(--brand-soft);border-radius:4px;padding:3px 6px;font-size:9px}
+.decision-measures>.decision-observed {grid-column:1/-1;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:11px 18px;font-size:10px;color:var(--muted)}
+.decision-observed dt {font-weight:400}
+.decision-observed dd {font-size:10px}
+.decision-observed>span {flex-basis:100%}
+.portal-university-card .decision-summary {width:100%;margin-top:0}
+.portal-university-card .decision-tuition-summary {padding:14px}
+.portal-university-card .decision-measures>div {padding:14px}
+.portal-university-card .decision-measures>.decision-observed {padding:10px 14px}
+.portal-university-card .decision-value {font-size:19px}
+.portal-programme-card .decision-summary {margin-top:0}
+.portal-programme-card .decision-measures .decision-observed>span {display:none}
+.study-compare-grid .decision-measures {grid-template-columns:1fr}
+.study-compare-grid .decision-measures>div:nth-child(2) {border-left:0;border-top:1px solid var(--line)}
+.decision-fees-section {padding:30px;border:1px solid var(--line);border-radius:17px;background:var(--surface);min-width:0}
+.decision-fees-heading {display:flex;align-items:start;justify-content:space-between;gap:20px;margin-bottom:16px}
+.decision-fees-heading h2 {font-size:25px;font-weight:600;letter-spacing:-.025em;line-height:1.4;color:var(--panel);margin:8px 0 0}
+.decision-fees-heading>span {font-size:11px;color:var(--muted);padding-top:5px;flex-shrink:0}
+.decision-fee-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.decision-fee-option {padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--surface-soft);display:flex;flex-direction:column;align-items:start;gap:11px;min-width:0}
+.decision-fee-scope {font-size:11px;color:var(--brand);font-weight:600;line-height:1.7}
+.decision-fee-option h3 {font-size:24px;font-weight:650;letter-spacing:-.025em;color:var(--brand-hover);margin:0;line-height:1.4}
+.decision-fee-option h3>span {display:block;font-size:11px;letter-spacing:0;font-weight:500;color:var(--muted);margin-top:5px}
+.decision-fee-option>p {font-size:12px;line-height:1.8;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.decision-fee-option>.decision-fee-audience {font-weight:600;color:var(--ink)}
+.decision-fee-option .text-link {font-size:12px;margin-top:auto;padding-top:6px}
+.decision-fee-option>small {font-size:10px;line-height:1.8;color:var(--muted)}
+.decision-fee-note {padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.decision-range-note {font-size:13px;line-height:1.85;color:var(--brand-hover);padding:15px 18px;background:var(--brand-soft);border-radius:9px}
+.decision-programme-examples {border-top:1px solid var(--line);padding-top:18px;margin:20px 0}
+.decision-programme-examples>summary {font-size:13px;font-weight:600;color:var(--brand);cursor:pointer}
+.decision-programme-links {display:grid;gap:6px;padding-left:17px;margin:0;font-size:12px;line-height:1.7}
+.decision-evidence-note {font-size:12px;line-height:1.9;color:var(--muted);padding:18px 20px;border-left:3px solid var(--brand);background:var(--brand-soft);margin:0}
+.portal-university-summary>.decision-measures {margin-bottom:20px;grid-template-columns:1fr}
+.portal-university-summary .decision-measures>div:nth-child(2) {border-left:0;border-top:1px solid var(--line)}
+.portal-detail-layout .decision-fees-section .decision-fee-grid {grid-template-columns:1fr}
+@media(max-width:850px){.decision-fees-section {padding:24px}.decision-fees-heading {flex-wrap:wrap;gap:8px}.portal-detail-layout .decision-fees-section .decision-fee-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.decision-fees-section {padding:24px 18px}.decision-fee-grid,.portal-detail-layout .decision-fees-section .decision-fee-grid {grid-template-columns:1fr}.decision-fee-option {padding:19px}.decision-value {font-size:20px}.decision-measures>div {padding:15px}.decision-fees-heading h2 {font-size:24px}}
