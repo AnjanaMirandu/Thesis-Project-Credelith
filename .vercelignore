@@ -6,6 +6,14 @@
 .neon
 .thesis-review
 .npm-cache
+.local-archive
+.vscode
+docs
+**/tests
+**/README.md
+tools/*.py
+tools/start-credelith.cjs
+Start Credelith.cmd
 **/node_modules
 **/dist
 **/.env

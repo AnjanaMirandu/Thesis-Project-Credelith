@@ -54,6 +54,8 @@ The deployed application is [credelith.vercel.app](https://credelith.vercel.app)
 
 ## Local setup
 
+See [workspace maintenance](docs/workspace-maintenance.md) for the local recovery archive, VS Code visibility settings and deployment file exclusions.
+
 For the configured project, double-click **Start Credelith.cmd**, or run `node tools/start-credelith.cjs`. It builds changed sources, starts the preview at `http://127.0.0.1:4173`, waits for its API, and opens the browser. Keep the launcher window open while using the local app. The preview and development server now monitor the local API and restart it if its process stops. They reuse an already-running API and do not terminate processes they did not start. No Windows service or paid hosting is installed.
 
 The idle monitor checks only the local TCP listener, rather than continually querying the cloud database. Database health is checked when the app needs the API. Existing database and signing configuration are retained, including the existing review launcher when present. Transient failures while reading document requests are retried at most twice; submissions and public verification links are not automatically retried.

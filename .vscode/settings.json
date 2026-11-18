@@ -1,0 +1,41 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/__pycache__": true,
+    ".agents": true,
+    ".codex": true,
+    ".neon": true,
+    ".vercel": true,
+    ".thesis-review": true,
+    ".local-archive": true,
+    ".npm-cache": true,
+    "skills-lock.json": true,
+    "Thesis Project Review.md": true,
+    "backend/data": true,
+    "backend/.env": true,
+    "docs/local-review-*.md": true,
+    "docs/neon-agent-setup.md": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/__pycache__": true,
+    ".agents": true,
+    ".codex": true,
+    ".vercel": true,
+    ".thesis-review": true,
+    ".local-archive": true,
+    ".npm-cache": true,
+    "backend/data": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/__pycache__/**": true,
+    "**/.local-archive/**": true,
+    "**/.thesis-review/**": true,
+    "**/.npm-cache/**": true
+  }
+}

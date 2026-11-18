@@ -9,6 +9,7 @@ dist/
 *.sqlite-shm
 .thesis-review/
 .npm-cache/
+.local-archive/
 *.log
 .neon
 .vercel/
