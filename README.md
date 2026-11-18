@@ -50,7 +50,7 @@ Students can keep requests for several programmes or universities pending at onc
 
 ## Hosting
 
-The repository root includes a single-project Vercel configuration for the website and API. See [deployment instructions](docs/deployment.md) for build settings, private environment variables and verification checks.
+The deployed application is [credelith.vercel.app](https://credelith.vercel.app), with source in the private [Credelith GitHub repository](https://github.com/AnjanaMirandu/credelith). The repository root includes a single-project Vercel configuration for the website and API. See [deployment instructions](docs/deployment.md) for build settings, private environment variables and verification checks.
 
 ## Local setup
 
@@ -58,7 +58,7 @@ For the configured project, double-click **Start Credelith.cmd**, or run `node t
 
 The idle monitor checks only the local TCP listener, rather than continually querying the cloud database. Database health is checked when the app needs the API. Existing database and signing configuration are retained, including the existing review launcher when present. Transient failures while reading document requests are retried at most twice; submissions and public verification links are not automatically retried.
 
-The reviewed app is connected to a Neon PostgreSQL database on the ongoing Free plan. Existing accounts and records were migrated and verified; SQLite copies remain as backups. See [Cloud database setup and console](docs/cloud-database.md) for connection configuration, table details, verification and recovery instructions. The website itself still runs locally until separately deployed.
+The reviewed app is connected to a Neon PostgreSQL database on the ongoing Free plan. Existing accounts and records were migrated and verified; SQLite copies remain as backups. See [Cloud database setup and console](docs/cloud-database.md) for connection configuration, table details, verification and recovery instructions. The Vercel deployment uses the same existing database and persistent signing configuration as the local app.
 
 ### 1. Backend
 
