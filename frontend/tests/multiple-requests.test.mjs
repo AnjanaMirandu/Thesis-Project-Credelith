@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {createServer} from 'vite'
+import {createServer} from './helpers/server.mjs'
 
 test('pending request matching distinguishes programme, university and document type',async suite=>{
   const server=await createServer({configFile:false,server:{middlewareMode:true,hmr:false,watch:null},appType:'custom'})

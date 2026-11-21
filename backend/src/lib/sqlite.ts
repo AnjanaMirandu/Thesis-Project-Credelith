@@ -213,7 +213,7 @@ export async function initDb() {
   const studentPassword = 'NorthbridgeStudent!2026';
 
   const uni = db.prepare('SELECT id FROM universities WHERE name = ?').get(institutionName);
-  const { v4: uuidv4 } = await import('uuid');
+  const { randomUUID: uuidv4 } = await import('node:crypto');
   const uniId = uni ? uni.id : uuidv4();
   if (!uni) {
     db.prepare('INSERT INTO universities (id, name) VALUES (?, ?)').run(uniId, institutionName);

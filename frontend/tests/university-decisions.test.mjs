@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import {createElement} from 'react'
 import {renderToStaticMarkup} from 'react-dom/server'
 import {MemoryRouter} from 'react-router-dom'
-import {createServer} from 'vite'
+import {createServer} from './helpers/server.mjs'
 import react from '@vitejs/plugin-react'
 import ts from 'typescript'
 

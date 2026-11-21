@@ -1,6 +1,6 @@
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID } from 'node:crypto';
 import { assertCloudSigningSecrets } from './config';
 
 const getSecret = () => {
@@ -31,5 +31,5 @@ export function verifyJwt(token: string) {
 }
 
 export function createId() {
-  return uuidv4();
+  return randomUUID();
 }

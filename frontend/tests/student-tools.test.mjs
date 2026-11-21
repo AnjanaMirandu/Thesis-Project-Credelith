@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import ts from 'typescript'
-import {createServer} from 'vite'
+import {createServer} from './helpers/server.mjs'
 import react from '@vitejs/plugin-react'
 
 test('student tools keep request updates and printable selections within their privacy boundaries',async suite=>{

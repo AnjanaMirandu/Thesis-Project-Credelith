@@ -38,7 +38,7 @@ test('standalone thesis credential lifecycle and privacy controls', async t => {
       await initDb();
       assert.equal(db.prepare('SELECT COUNT(*) AS total FROM verification_requests WHERE id = ?').get('legacy-request').total,1);
     });
-    await t.test('thesis demo accounts sign in; registration cannot grant administrator rights', async () => {
+    await t.test('testing accounts sign in; registration cannot grant administrator rights', async () => {
       admin = (await request('/api/auth/login', { body: { email:'admin@northbridge.edu',password:'NorthbridgeAdmin!2026' } })).body.token;
       student = (await request('/api/auth/login', { body: { email:'student@northbridge.edu',password:'NorthbridgeStudent!2026' } })).body.token;
       assert.ok(admin && student);

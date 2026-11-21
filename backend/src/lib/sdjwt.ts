@@ -1,5 +1,4 @@
 import crypto from 'crypto';
-import { SdJwt } from '@sd-jwt/core';
 import { assertCloudSigningSecrets } from './config';
 
 function getSecret(): Buffer {
@@ -8,25 +7,31 @@ function getSecret(): Buffer {
   return Buffer.from(value.padEnd(32, '0').slice(0, 32));
 }
 
-function createSignerAndVerifier() {
+async function createSdJwtInstance() {
+  const { SdJwtInstance } = await import('@sd-jwt/core');
   const secret = getSecret();
-
-  const signer = async (data: string) =>
-    crypto.createHmac('sha256', secret).update(Buffer.from(data)).digest();
-
-  const verifier = async ({ message, signature, header }: { message: string; signature: Uint8Array; header: Record<string, unknown> }) => {
-    if (header.alg !== 'HS256') return false;
-    const expected = crypto.createHmac('sha256', secret).update(message).digest();
-    const actual = Buffer.from(signature);
-    if (actual.length !== expected.length) return false;
-    return crypto.timingSafeEqual(actual, expected);
-  };
-
-  return { signer, verifier };
+  return new SdJwtInstance<Record<string, unknown>>({
+    signAlg: 'HS256',
+    signer: data => crypto.createHmac('sha256', secret).update(data).digest('base64url'),
+    verifier: (data, signature) => {
+      const header = JSON.parse(Buffer.from(data.split('.')[0], 'base64url').toString('utf8'));
+      if (header.alg !== 'HS256') return false;
+      const expected = crypto.createHmac('sha256', secret).update(data).digest();
+      const actual = Buffer.from(signature, 'base64url');
+      return actual.length === expected.length && crypto.timingSafeEqual(actual, expected);
+    },
+    hasher: (data, algorithm) => {
+      if (algorithm !== 'sha-256') throw new Error('Unsupported disclosure hash algorithm');
+      return crypto.createHash('sha256').update(typeof data === 'string' ? data : Buffer.from(data)).digest();
+    },
+    hashAlg: 'sha-256',
+    allowedDisclosureHashAlgorithms: ['sha-256'],
+    saltGenerator: () => crypto.randomBytes(16).toString('base64url'),
+  });
 }
 
 export async function issueSdJwt(payload: Record<string, any>) {
-  const claims = {
+  const claims: Record<string, unknown> = {
     ...payload,
     iss: process.env.CREDENTIAL_ISSUER || 'urn:ppdacv:thesis-demo',
     vct: payload.documentType === 'enrolment' ? 'Academic-Enrolment' : 'University-Degree',
@@ -37,38 +42,19 @@ export async function issueSdJwt(payload: Record<string, any>) {
     (key) => !['iss', 'iat', 'vct'].includes(key),
   );
 
-  // The installed 0.2 API expects a boolean map, rather than an _sd list.
-  const disclosureFrame = Object.fromEntries(selectivelyDisclosableKeys.map(key => [key, true]));
-
-  const { signer, verifier } = createSignerAndVerifier();
-  const sdjwt = new SdJwt({
-    header: { alg: 'HS256', typ: 'dc+sd-jwt' },
-    payload: claims,
-  })
-    .withSigner(signer as any)
-    .withSaltGenerator(() => crypto.randomBytes(16).toString('base64url'))
-    .withHasher({
-      hasher: (data: string) => crypto.createHash('sha256').update(data).digest(),
-      algorithm: 'sha-256',
-    })
-    .withDisclosureFrame(disclosureFrame as any);
-
-  // toCompact applies the frame once and signs the resulting payload.
-  const token = await sdjwt.toCompact();
-
-  return token;
+  const sdjwt = await createSdJwtInstance();
+  // The SDK's recursive frame type cannot infer runtime attribute names.
+  const disclosureFrame = { _sd: selectivelyDisclosableKeys } as Parameters<typeof sdjwt.issue>[1];
+  return sdjwt.issue(claims, disclosureFrame, { header: { typ: 'dc+sd-jwt' } });
 }
 
 export async function verifySdJwtToken(sd_jwt_token: string) {
   if (!sd_jwt_token) return null;
 
   try {
-    const { verifier } = createSignerAndVerifier();
-    const sdjwt = SdJwt.fromCompact(sd_jwt_token);
-    sdjwt.withHasher({ hasher: (data: string) => crypto.createHash('sha256').update(data).digest(), algorithm: 'sha-256' });
-    const verified = await sdjwt.verify(verifier as any, ['iss', 'vct']);
-    if (!verified.isValid || !verified.isSignatureValid) return null;
-    return await sdjwt.getPrettyClaims();
+    const sdjwt = await createSdJwtInstance();
+    const verified = await sdjwt.verify(sd_jwt_token, { requiredClaimKeys: ['iss', 'vct'] });
+    return verified.payload;
   } catch (error) {
     return null;
   }

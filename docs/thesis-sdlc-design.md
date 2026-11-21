@@ -94,7 +94,7 @@ The requirements are derived from the problem evidence and stakeholder needs.
 | NFR-04 | Auditability | Disclosure history should support accountability and evaluation. |
 | NFR-05 | Maintainability | The system should be modular, with separate frontend pages, backend routes, and reusable utilities. |
 | NFR-06 | Interoperability readiness | The design should be compatible in principle with digital credential standards such as SD-JWT and EU digital credentials. |
-| NFR-07 | Performance for prototype scale | Verification should respond quickly for demo and evaluation scenarios. |
+| NFR-07 | Performance for prototype scale | Verification should respond quickly for testing and evaluation scenarios. |
 | NFR-08 | Extensibility | Future work should support real electronic seals, wallet integration, and stronger cryptography. |
 
 ## 5. Selected Analysis and Modelling Methods
@@ -240,7 +240,7 @@ flowchart TB
 
 ## 9. Implementation Scope
 
-The current implementation is a demonstrative prototype, not a production-ready national credential system. It is sufficient for thesis demonstration because it implements the core workflows:
+The current implementation is an evaluation prototype, not a production-ready national credential system. It supports thesis evaluation through the core workflows:
 
 - admin login and credential issuing;
 - student credential management;

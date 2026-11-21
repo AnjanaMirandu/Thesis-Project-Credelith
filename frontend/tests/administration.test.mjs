@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {createElement} from 'react'
 import {renderToStaticMarkup} from 'react-dom/server'
 import {MemoryRouter} from 'react-router-dom'
-import {createServer} from 'vite'
+import {createServer} from './helpers/server.mjs'
 import react from '@vitejs/plugin-react'
 
 test('administrator entry and permission views distinguish host access from student sharing',async suite=>{

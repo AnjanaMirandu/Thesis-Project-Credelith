@@ -2,7 +2,7 @@ import express from 'express';
 import {adminAudit} from '../lib/adminAudit';
 import { store as db } from '../lib/store';
 import { asyncRoute } from '../lib/asyncRoute';
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID as uuidv4 } from 'node:crypto';
 import { requireAuth, requireRole, AuthedRequest } from '../middleware/authMiddleware';
 import { issueSdJwt } from '../lib/sdjwt';
 const router = express.Router();

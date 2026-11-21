@@ -84,7 +84,7 @@ npm run dev
 - Admin: `admin@northbridge.edu` / `NorthbridgeAdmin!2026`
 - Student: `student@northbridge.edu` / `NorthbridgeStudent!2026`
 
-These are demonstration accounts. Existing passwords are no longer reset automatically whenever the backend starts. Public registration creates student accounts only; administrator access cannot be selected on the registration form or granted through its API.
+These accounts are available for testing. Existing passwords are no longer reset automatically whenever the backend starts. Public registration creates student accounts only; administrator access cannot be selected on the registration form or granted through its API.
 
 ## Verification and testing
 
@@ -96,7 +96,7 @@ The reviewed preview now runs against Neon PostgreSQL on the ongoing Free plan. 
 
 ## Notes
 - This is a functional prototype designed for evaluation and presentation, not a production-ready cryptographic deployment.
-- The selective disclosure flow is implemented as a practical demonstration using realistic credential metadata and verification logic, rather than a full standard-compliant SD-JWT cryptographic stack.
+- The selective disclosure flow uses credential metadata and verification logic for project evaluation. It does not provide a complete standards-compliant institutional trust infrastructure.
 - For production deployment, a proper key management strategy, signed credential standards, and secure identity infrastructure would be required.
 
 

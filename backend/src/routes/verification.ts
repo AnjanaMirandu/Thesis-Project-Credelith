@@ -1,7 +1,7 @@
 import express from 'express';
 import { store as db } from '../lib/store';
 import { asyncRoute } from '../lib/asyncRoute';
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID as uuidv4 } from 'node:crypto';
 import { requireAuth, AuthedRequest } from '../middleware/authMiddleware';
 import { linkStatus } from '../lib/sharing';
 const router = express.Router();
