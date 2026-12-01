@@ -68,11 +68,11 @@ test('student request to reviewed issuance lifecycle',async suite=>{
       assert.equal((await call('/api/issue/credential',admin,{userId:otherId,requestId:pending,payload:enrolment})).status,400);
       assert.equal((await call('/api/issue/credential',admin,{userId,requestId:pending,payload:{...enrolment,degree:'Invented doctorate'}})).status,400);
       assert.equal((await call('/api/issue/credential',admin,{userId,requestId:pending,payload:{}})).status,400);
-      const result=await call('/api/issue/credential',admin,{userId,requestId:pending,payload:{...enrolment,university:'Untrusted catalogue institution'}});assert.equal(result.status,200);
+      const result=await call('/api/issue/credential',admin,{userId,requestId:pending,institutionName:'Vilnius University',payload:{...enrolment,university:'Untrusted catalogue institution'}});assert.equal(result.status,200);
       const repeated=await call('/api/issue/credential',admin,{userId,requestId:pending,payload:enrolment});assert.equal(repeated.status,409);
       const state=(await call('/api/requests',student)).body.requests.find(row=>row.id===pending);assert.equal(state.status,'fulfilled');assert.equal(state.credential_id,result.body.id);assert.ok(state.resolved_at);
       const credentials=(await call('/api/student/credentials',student)).body;assert.equal(credentials.length,1);
-      const payload=JSON.parse(credentials[0].payload_json);assert.equal(payload.degree,undefined);assert.equal(payload.documentType,'enrolment');assert.equal(payload.university,'Northbridge University');assert.equal(payload.fullName,'Reviewed Student');
+      const payload=JSON.parse(credentials[0].payload_json);assert.equal(payload.degree,undefined);assert.equal(payload.documentType,'enrolment');assert.equal(payload.university,'Vilnius University');assert.equal(payload.fullName,'Reviewed Student');
       assert.deepEqual((await call('/api/student/credentials',other)).body,[]);
       const shared=await call('/api/verification/create',student,{credentialId:result.body.id,attributes:['programme','status'],purpose:'enrolment',singleUse:true});assert.equal(shared.status,200);
       const verified=await call('/api/public'+shared.body.url);assert.equal(verified.body.valid,true);assert.deepEqual(verified.body.disclosures.map(row=>row.attribute_name).sort(),['programme','status']);assert.equal(JSON.stringify(verified.body).includes('Reviewed Student'),false);
@@ -90,7 +90,7 @@ test('student request to reviewed issuance lifecycle',async suite=>{
     });
     await suite.test('simultaneous reviews cannot issue duplicate documents for one request',async()=>{
       const id=(await call('/api/requests',student,{...form,requestType:'degree'})).body.id;
-      const body={userId,requestId:id,payload:{fullName:'Verified Student',programme:'Computing',degree:'Bachelor of Computing',qualificationLevel:'EQF 6'}};
+      const body={userId,requestId:id,institutionName:'Vilnius University',payload:{fullName:'Verified Student',programme:'Computing',degree:'Bachelor of Computing',qualificationLevel:'EQF 6'}};
       const results=await Promise.all([call('/api/issue/credential',admin,body),call('/api/issue/credential',admin,body)]);
       assert.deepEqual(results.map(result=>result.status).sort(),[200,409]);
       assert.equal((await call('/api/student/credentials',student)).body.length,2);

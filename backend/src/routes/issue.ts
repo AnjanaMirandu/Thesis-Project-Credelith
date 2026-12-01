@@ -5,6 +5,7 @@ import { asyncRoute } from '../lib/asyncRoute';
 import { randomUUID as uuidv4 } from 'node:crypto';
 import { requireAuth, requireRole, AuthedRequest } from '../middleware/authMiddleware';
 import { issueSdJwt } from '../lib/sdjwt';
+import { academicUniversity } from '../lib/credentialInstitution';
 const router = express.Router();
 router.use(requireAuth);
 router.use(requireRole('admin'));
@@ -32,7 +33,10 @@ router.post('/credential', asyncRoute(async (req: AuthedRequest, res) => {
         return res.status(400).json({ error: 'Confirm the student name, programme and applicable award before issuing.' });
     if (requested?.request_type === 'enrolment' && (payload.documentType !== 'enrolment' || payload.degree))
         return res.status(400).json({ error: 'An enrolment confirmation must not claim an awarded degree.' });
-    const record = { ...payload, university: institution.name };
+    const university = academicUniversity(requested?.catalogue_reference_json, req.body.institutionName);
+    if (!university)
+        return res.status(400).json({ error: 'Confirm the real university name before issuing this document.' });
+    const record = { ...payload, university };
     if (requested?.request_type === 'enrolment')
         record.documentTitle = 'Enrolment confirmation';
     const id = uuidv4();

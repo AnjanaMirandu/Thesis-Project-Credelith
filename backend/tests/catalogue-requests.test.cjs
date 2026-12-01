@@ -90,12 +90,30 @@ test('catalogue-assisted document requests use trusted reference data',async sui
       const reference=(await call('/api/requests',student)).body.requests.find(row=>row.id===institutionOnly.body.id).catalogue_reference;assert.equal(reference.relation,'institution-only');assert.equal(reference.programme,null);
       await cancel(institutionOnly.body.id);
     });
-    await suite.test('review preserves reference details without changing the configured issuer or issuing automatically',async()=>{
+    await suite.test('manual issuance rejects missing and placeholder universities without saving a credential',async()=>{
+      const before=db.prepare('SELECT COUNT(*) AS total FROM credentials').get().total;
+      for(const institutionName of [undefined,'','Vilnius Demo University','Northbridge University']){
+        const response=await call('/api/issue/credential',admin,{userId,institutionName,payload:{fullName:'Reviewed Student',programme:'Computing',degree:'Bachelor of Computing',university:'Vilnius University'}});
+        assert.equal(response.status,400);
+      }
+      assert.equal(db.prepare('SELECT COUNT(*) AS total FROM credentials').get().total,before);
+    });
+    await suite.test('review uses the referenced university while preserving the configured platform issuer',async()=>{
       const created=await call('/api/requests',student,{...form,catalogueSelection:{institutionCode:'211950810',programmeCode:programme.code}});assert.equal(created.status,201);
       const queued=(await call('/api/requests',admin)).body.requests.find(row=>row.id===created.body.id);assert.equal(queued.catalogue_reference.institution.code,'211950810');
       const recordBefore=JSON.stringify(queued.catalogue_reference);
       const reviewed=await call('/api/issue/credential',admin,{userId,requestId:created.body.id,payload:{fullName:'Reviewed Student',programme:queued.programme,degree:programme.award,qualificationLevel:`EQF ${programme.eqf}`,university:'Untrusted automatic issuer'}});assert.equal(reviewed.status,200);
-      const credential=(await call('/api/student/credentials',student)).body.find(row=>row.id===reviewed.body.id);assert.equal(JSON.parse(credential.payload_json).university,'Northbridge University');
+      const credential=(await call('/api/student/credentials',student)).body.find(row=>row.id===reviewed.body.id);
+      assert.equal(JSON.parse(credential.payload_json).university,queued.catalogue_reference.institution.alias);
+      assert.equal(credential.university_id,db.prepare('SELECT id FROM universities ORDER BY created_at LIMIT 1').get().id);
+      const {verifySdJwtToken}=require('../dist/lib/sdjwt');
+      const signed=await verifySdJwtToken(credential.sd_jwt_token);
+      assert.equal(signed.university,queued.catalogue_reference.institution.alias);
+      assert.equal(signed.iss,'urn:ppdacv:thesis-demo');
+      const link=await call('/api/verification/create',student,{credentialId:credential.id,attributes:['university']});
+      assert.equal(link.status,200);
+      const publicView=await call('/api/public'+link.body.url);
+      assert.deepEqual(publicView.body.disclosures,[{attribute_name:'university',attribute_value:queued.catalogue_reference.institution.alias}]);
       await initDb();const persisted=(await call('/api/requests',student)).body.requests.find(row=>row.id===created.body.id);assert.equal(JSON.stringify(persisted.catalogue_reference),recordBefore);assert.equal(persisted.status,'fulfilled');
     });
   } finally {await new Promise(resolve=>server.close(resolve));fs.unlinkSync(process.env.DB_FILE);fs.rmdirSync(directory)}

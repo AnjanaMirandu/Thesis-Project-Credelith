@@ -9,10 +9,14 @@
 .local-archive
 .vscode
 docs
+artifacts
+Snapshots
+README_CODEX_REPORT
 **/tests
 **/README.md
 tools/*.py
 tools/start-credelith.cjs
+tools/correct-credential-institutions.cjs
 Start Credelith.cmd
 **/node_modules
 **/dist

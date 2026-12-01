@@ -19,7 +19,7 @@ export default function DocumentRequests() {
   const [catalogueChoice,setCatalogueChoice]=useState<CatalogueChoice>({institutionCode:params.get('institution') || '',programmeCode:params.get('programme') || ''})
   const effectiveChoice=initialRequestChoice(catalogue.data,catalogueChoice)
   const selection=resolveRequestChoice(catalogue.data,effectiveChoice)
-  const [requestType,setRequestType]=useState<'enrolment'|'degree'>('enrolment'),[fullName,setFullName]=useState(''),[studentNumber,setStudentNumber]=useState(''),[programme,setProgramme]=useState(''),[message,setMessage]=useState('')
+  const [requestType,setRequestType]=useState<'enrolment'|'degree'>(()=>params.get('type') === 'degree' ? 'degree' : 'enrolment'),[fullName,setFullName]=useState(''),[studentNumber,setStudentNumber]=useState(''),[programme,setProgramme]=useState(''),[message,setMessage]=useState('')
   const [submitting,setSubmitting]=useState(false),[submitError,setSubmitError]=useState(''),[success,setSuccess]=useState(false)
   const requestedProgramme=entryMode==='catalogue' ? selection?.programme?.nameLt || '' : programme.trim()
   const duplicate=matchingPendingRequest(requests,requestType,requestedProgramme,entryMode==='catalogue'?selection:null)

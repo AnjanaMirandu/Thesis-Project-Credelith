@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import api, { errorMessage } from './api'
 import { credentialPayload } from './privacy'
 import { locale, t } from './i18n'
+import { useRefreshOnReturn } from './useRefreshOnReturn'
 
 export type Credential = { id: string; user_id: string; payload_json: string; issued_at: string; expires_at: string | null; revoked: number | boolean }
 export type HistoryEvent = { id: string; credential_id: string; verifier: string; verification_status: string; attributes_shared: number; attributes?: string[]; created_at: string }
@@ -57,6 +58,7 @@ export function useWorkspaceData(role: 'student' | 'admin') {
   const [error, setError] = useState('')
   const [loadedAt, setLoadedAt] = useState<string | null>(null)
   const [revision, setRevision] = useState(0)
+  useRefreshOnReturn(() => setRevision(value => value + 1))
   useEffect(() => {
     const controller = new AbortController()
     setLoading(true); setError('')

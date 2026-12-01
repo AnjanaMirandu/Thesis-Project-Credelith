@@ -28,6 +28,12 @@
 .purpose-options>button[aria-pressed=true] { background: #eaf3ed; border-color: #b0d3d6; }
 .purpose-options strong { display: block; font-size: 13px; font-weight: 600; color: var(--ink); }
 .purpose-options small { display: block; font-size: 11px; color: var(--muted); line-height: 1.7; margin-top: 5px; }
+.sharing-purpose-recovery { margin-top:16px; padding:18px; border:1px solid var(--line); border-radius:11px; background:var(--brand-soft); }
+.sharing-purpose-recovery h3 { margin:0; font-size:15px; color:var(--ink); }
+.sharing-purpose-recovery p { font-size:12px; line-height:1.8; margin:10px 0 16px; }
+.sharing-purpose-records { display:grid; gap:10px; margin-bottom:16px; }
+.sharing-purpose-record { display:flex; flex-direction:column; align-items:flex-start; gap:6px; min-width:0; white-space:normal; overflow-wrap:anywhere; }
+.sharing-purpose-record span, .sharing-purpose-record small { font-size:12px; line-height:1.6; }
 .purpose-indicator { width: 16px; height: 16px; border: 1px solid #bfcfd3; border-radius: 50%; flex-shrink: 0; }
 [aria-pressed=true]>.purpose-indicator { border: 5px solid #64929f; background: white; }
 .attribute-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 17px; margin-top: 34px; }

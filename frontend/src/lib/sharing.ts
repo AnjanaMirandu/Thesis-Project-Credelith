@@ -5,6 +5,7 @@ import { CredentialRequest } from './requests'
 import {t} from './i18n'
 import {formatDate} from './workspace'
 import { readRequestWorkspace } from './requestRead'
+import { useRefreshOnReturn } from './useRefreshOnReturn'
 
 export type SharingPurpose = 'degree' | 'enrolment' | 'custom'
 export const purposes: { id: SharingPurpose; title: string; detail: string; keys: string[]; required: string[] }[] = [
@@ -12,8 +13,12 @@ export const purposes: { id: SharingPurpose; title: string; detail: string; keys
   { id:'enrolment', title:'Enrolment details', detail:'Programme, status, study year and institution', keys:['programme','status','studyYear','university'], required:['programme','status'] },
   { id:'custom', title:'Choose individually', detail:'A selection tailored to your recipient', keys:[], required:[] },
 ]
+export function sharingPurposeAvailable(payload: Record<string, unknown>, purpose: SharingPurpose) {
+  if (purpose === 'degree' && payload.documentType === 'enrolment') return false
+  return (purposes.find(option => option.id === purpose)?.required || []).every(key => typeof payload[key] === 'string' && (payload[key] as string).trim().length > 0)
+}
 export function presetSelection(payload: Record<string, unknown>, purpose: SharingPurpose) {
-  const keys = purposes.find(option => option.id === purpose)?.keys || []
+  const keys = sharingPurposeAvailable(payload, purpose) ? purposes.find(option => option.id === purpose)?.keys || [] : []
   return Object.fromEntries(Object.keys(payload).map(key => [key, keys.includes(key)]))
 }
 export function selectedDisclosures(payload: Record<string, unknown>, selection: Record<string, boolean>) {
@@ -59,6 +64,7 @@ export function useSharingLinks() {
 export function useSharingAvailability() {
   const [credentials,setCredentials]=useState<Credential[]>([]),[requests,setRequests]=useState<CredentialRequest[]>([])
   const [loading,setLoading]=useState(true),[error,setError]=useState(''),[requestsUnavailable,setRequestsUnavailable]=useState(false),[revision,setRevision]=useState(0)
+  useRefreshOnReturn(() => setRevision(value => value + 1))
   useEffect(()=>{
     const controller=new AbortController();setLoading(true);setError('');setRequestsUnavailable(false)
     Promise.allSettled([api.get('/api/student/credentials',{signal:controller.signal}),readRequestWorkspace(controller.signal)]).then(([wallet,review])=>{

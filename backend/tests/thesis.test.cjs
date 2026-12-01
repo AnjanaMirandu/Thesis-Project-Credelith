@@ -57,9 +57,9 @@ test('standalone thesis credential lifecycle and privacy controls', async t => {
       assert.equal((await request('/api/auth/login',{body:{...accounts[0],portal:'owner'}})).status,400);
       const wrongPassword=await request('/api/auth/login',{body:{...accounts[0],portal:'student',password:'WrongFixturePassword'}});assert.equal(wrongPassword.status,401);assert.equal(wrongPassword.body.error,'Invalid credentials');
     });
-    await t.test('issuance assigns the configured thesis institution and persists a signed credential', async () => {
+    await t.test('issuance uses the administrator-confirmed university and preserves the platform issuer', async () => {
       const me = await request('/api/student/me',{token:student});
-      const issued = await request('/api/issue/credential',{token:admin,body:{userId:me.body.id,payload:{fullName:'Thesis Test Student',degree:'Bachelor of Science',programme:'Software Engineering',studentId:'TEST-01',university:'Untrusted supplied issuer'}}});
+      const issued = await request('/api/issue/credential',{token:admin,body:{userId:me.body.id,institutionName:'Vilnius University',payload:{fullName:'Thesis Test Student',degree:'Bachelor of Science',programme:'Software Engineering',studentId:'TEST-01',university:'Untrusted supplied issuer'}}});
       assert.equal(issued.status,200);
       assert.ok(issued.body.sd_jwt_token);
       const { verifySdJwtToken } = require('../dist/lib/sdjwt');
@@ -74,7 +74,8 @@ test('standalone thesis credential lifecycle and privacy controls', async t => {
       credential=issued.body.id;
       const record=db.prepare('SELECT * FROM credentials WHERE id = ?').get(credential);
       assert.ok(record.university_id);
-      assert.equal(JSON.parse(record.payload_json).university,'Northbridge University');
+      assert.equal(JSON.parse(record.payload_json).university,'Vilnius University');
+      assert.equal(verified.university,'Vilnius University');
     });
     await t.test('public verification discloses only the chosen field and records its exact name', async () => {
       const created=await request('/api/verification/create',{token:student,body:{credentialId:credential,attributes:['degree'],expiresMinutes:15}});

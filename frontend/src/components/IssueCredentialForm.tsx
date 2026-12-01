@@ -15,6 +15,8 @@ export default function IssueCredentialForm({ onIssued, refreshKey = 0, credenti
   const [selectedUser, setSelectedUser] = useState(credentialRequest?.user_id || '')
   const [fullName, setFullName] = useState(credentialRequest?.full_name || '')
   const [programme, setProgramme] = useState(credentialRequest?.programme || '')
+  const referencedInstitution = credentialRequest?.catalogue_reference?.institution
+  const [institutionName, setInstitutionName] = useState(referencedInstitution?.alias?.trim() || referencedInstitution?.name || '')
   const [studentId, setStudentId] = useState(credentialRequest?.student_number || '')
   const [degree, setDegree] = useState(credentialRequest?.request_type==='degree' ? credentialRequest.catalogue_reference?.programme?.award || '' : '')
   const [studyYear, setStudyYear] = useState<number|''>('')
@@ -62,7 +64,7 @@ export default function IssueCredentialForm({ onIssued, refreshKey = 0, credenti
         ...(studentId.trim() ? {studentId} : {}),
         ...(enrolment ? {documentType:'enrolment',documentTitle:'Enrolment confirmation'} : {degree,graduationYear,...(qualificationLevel ? {qualificationLevel} : {})})
       }
-      await axios.post('/api/issue/credential', { userId: selectedUser, payload, ...(credentialRequest ? {requestId:credentialRequest.id} : {}) }, { headers: { Authorization: `Bearer ${token}` } })
+      await axios.post('/api/issue/credential', { userId: selectedUser, payload, institutionName, ...(credentialRequest ? {requestId:credentialRequest.id} : {}) }, { headers: { Authorization: `Bearer ${token}` } })
       setError(null)
       setSuccess('Credential issued successfully.')
       onIssued?.()
@@ -89,6 +91,11 @@ export default function IssueCredentialForm({ onIssued, refreshKey = 0, credenti
       <div>
         <label htmlFor="issue-programme" className="mb-1 block text-sm font-medium text-slate-700">{t("Programme")}</label>
         <input id="issue-programme" required value={programme} onChange={e=>setProgramme(e.target.value)} className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 outline-none transition focus:border-blue-500 focus:bg-white" />
+      </div>
+      <div>
+        <label htmlFor="issue-institution" className="mb-1 block text-sm font-medium text-slate-700">{t('University')}</label>
+        <input id="issue-institution" required maxLength={300} readOnly={!!referencedInstitution} value={institutionName} onChange={event=>setInstitutionName(event.target.value)} aria-describedby="issue-institution-help" className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 outline-none transition focus:border-blue-500 focus:bg-white" />
+        <small id="issue-institution-help">{t(referencedInstitution ? 'University selected in this document request.' : 'Enter the real university named in the academic record.')}</small>
       </div>
       <div>
         <label htmlFor="issue-studentId" className="mb-1 block text-sm font-medium text-slate-700">{t("Student ID")}</label>

@@ -1,6 +1,6 @@
 import { Icon } from './components/WorkspaceUI'
 import { t, useLanguage } from './lib/i18n'
-import { useEffect, useState, ReactNode, lazy, Suspense } from 'react'
+import { useEffect, useState, ReactNode, lazy, Suspense, Fragment } from 'react'
 import { Routes, Route, NavLink, Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { useSession } from './lib/session'
 const LandingPage=lazy(()=>import('./pages/LandingPage'))
@@ -28,7 +28,7 @@ function Protected({ role, children }: { role: string; children: ReactNode }) {
   if (loading) return <div className="state-panel" role="status">{t("Loading your workspace…")}</div>
   if (!user) return <Navigate to={role==='admin'?'/admin/login':'/student/login'} replace state={{ returnTo: location.pathname + location.search }} />
   if (user.role !== role) return <Navigate to={user.role === 'admin' ? '/admin' : '/student/credentials'} replace />
-  return <>{children}</>
+  return <Fragment key={user.id}>{children}</Fragment>
 }
 function Home() {
   useLanguage()

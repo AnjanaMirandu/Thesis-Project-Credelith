@@ -43,6 +43,8 @@ The backend independently resolves catalogue codes against `frontend/public/refe
 
 Students can keep requests for several programmes or universities pending at once. Only the same programme/institution and document type already awaiting review is blocked. See [multiple document requests](docs/multiple-document-requests.md) for identity rules, migration and concurrency checks.
 
+Issued records use the real university named in the reviewed request, rather than a legacy demo issuer label. The administrator confirms the university explicitly for manual records. The academic university is separate from the platform issuer, and existing sharing receipts retain their original selection. See [university names in academic records](docs/credential-institution-names.md).
+
 ## Architecture
 - `backend/` - Express + TypeScript API, local SQLite or cloud PostgreSQL persistence, JWT-based authentication, credential issuance, verification, and revocation
 - `frontend/` - Vite + React + TypeScript interface with Tailwind styling
@@ -89,6 +91,8 @@ These accounts are available for testing. Existing passwords are no longer reset
 ## Verification and testing
 
 Run `npm test` in both `backend/` and `frontend/`, then `npm run build` in each. Backend tests create a disposable SQLite database and cover role restrictions, credential issuance and signatures, selected-attribute verification, bounded link lifetimes, single-use consumption, revocation and withheld data on invalid credentials. Frontend checks cover thesis content, form labels, absence of unrelated school content and unique disclosure statistics.
+
+After building, `npm run test:sharing-session` exercises sharing across independent synthetic accounts, repeated sign-ins, browser refresh, newly issued records and cross-tab session changes. It requires Playwright and Google Chrome; see [sharing regression setup](docs/sharing-links.md#keeping-account-and-document-state-current).
 
 Both Vite development and preview use the same `/api` proxy to the local thesis backend at `127.0.0.1:4000`. Public verification also uses that same-origin API. Authentication uses the project's own `ppdacv.token` storage key. No school API is used. The preview on port 4173 serves the current `frontend/dist` build.
 

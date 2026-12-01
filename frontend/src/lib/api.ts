@@ -11,8 +11,11 @@ api.interceptors.request.use(config => {
 })
 api.interceptors.response.use(response => response, error => {
   if (error.response?.status === 401 && !/\/api\/(auth\/|public\/)/.test(error.config?.url || '')) {
-    localStorage.removeItem(TOKEN_KEY)
-    window.dispatchEvent(new Event(SESSION_EVENT))
+    const currentToken = localStorage.getItem(TOKEN_KEY)
+    if (currentToken && error.config?.headers?.Authorization === `Bearer ${currentToken}`) {
+      localStorage.removeItem(TOKEN_KEY)
+      window.dispatchEvent(new Event(SESSION_EVENT))
+    }
   }
   return Promise.reject(error)
 })

@@ -58,6 +58,9 @@ test('catalogue choices assist requests without inventing qualifications',async 
       const request={id:'fixture',user_id:'owner',student_email:'owner@fixture.test',request_type:'degree',full_name:'Actual student name',programme:programme.nameLt,student_number:'ID-01',catalogue_reference:reference}
       const html=render(Issue,{credentialRequest:request})
       assert.match(html,/value="Bachelor of Computing"/);assert.match(html,/<option value="EQF 6" selected/)
+      assert.match(html,/<input[^>]*id="issue-institution"[^>]*readonly=""[^>]*value="Vilnius University VU"/)
+      const manual=render(Issue)
+      assert.match(manual,/<input[^>]*id="issue-institution"[^>]*required=""[^>]*value=""/)
       const unknown=render(Issue,{credentialRequest:{...request,catalogue_reference:{...reference,programme:{...programme,award:null,eqf:null}}}})
       assert.match(unknown,/<input[^>]*id="issue-degree"[^>]*value=""/)
       assert.match(unknown,/<option value="" selected="">Not specified/)

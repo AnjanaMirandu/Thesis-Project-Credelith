@@ -129,7 +129,7 @@ test('PostgreSQL schema, migration and HTTP credential lifecycle', async suite =
       const simultaneous = await Promise.all([call('/api/requests', student, form), call('/api/requests', student, form)]);
       assert.deepEqual(simultaneous.map(row => row.status).sort(), [201,409]);
       const requestId = simultaneous.find(row => row.status === 201).body.id;
-      const review = { userId:'student', requestId, payload:{ fullName:'Reviewed fixture', programme:'Computer science', degree:'Verified fixture award' } };
+      const review = { userId:'student', requestId, institutionName:'Vilnius University', payload:{ fullName:'Reviewed fixture', programme:'Computer science', degree:'Verified fixture award' } };
       const issued = await Promise.all([call('/api/issue/credential', admin, review), call('/api/issue/credential', admin, review)]);
       assert.deepEqual(issued.map(row => row.status).sort(), [200,409]);
       credential = issued.find(row => row.status === 200).body.id;
