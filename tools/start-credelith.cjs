@@ -14,7 +14,7 @@ function run(script,args,cwd){return new Promise((resolve,reject)=>{
 })}
 async function main(){
   const vite=path.join(frontend,'node_modules/vite/bin/vite.js')
-  if(!fs.existsSync(vite)||!fs.existsSync(path.join(backend,'node_modules/typescript/bin/tsc')))throw Error('Install dependencies in frontend and backend first. See README.md.')
+  if(!fs.existsSync(vite)||!fs.existsSync(path.join(backend,'node_modules/typescript/bin/tsc')))throw Error('Install dependencies with npm ci --prefix frontend and npm ci --prefix backend, then try again.')
   if(newest(path.join(backend,'src'))>newest(path.join(backend,'dist/index.js'))){
     console.log('Building the document service...');await run(path.join(backend,'node_modules/typescript/bin/tsc'),['-p','tsconfig.json'],backend)
   }

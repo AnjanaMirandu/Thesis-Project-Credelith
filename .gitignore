@@ -28,3 +28,13 @@ Thesis Project Review.md
 skills-lock.json
 docs/local-review-*.md
 docs/neon-agent-setup.md
+
+# Keep the GitHub repository focused on application source and required assets.
+artifacts/
+Snapshots/
+thesis/
+docs/
+.vscode/
+README*
+readme*
+Readme*
